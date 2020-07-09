@@ -63,8 +63,8 @@ Once you click go, you will be taken to a new page. In the main area are the bat
    * A header for the "Lock to transcriber" section, followed by a list of all transcriber users for you to select from.
    * A header for the "Lock to reviewer" section, followed by a list of all reviewer users for you to select from.
    * A header for the "Lock to admin" section, followed by a list of all admin users for you to select from.
-* **Review action* select from the dropdown to mark the items as approved or not approved.
-* **Priority action* selection from the dropdown to mark items as prioritized or not.
+* **Review action** select from the dropdown to mark the items as approved or not approved.
+* **Priority action** selection from the dropdown to mark items as prioritized or not.
 
 ## Records browse
 The Records browse view shows you every record for all of the items in the dataset. 
@@ -93,11 +93,12 @@ Edit actions take you to a new page with a series of fields in the main work are
 Needs review action: select from No Change, Needs review, does not need review.
 Needs work action: select from No change, mark as needs work, mark as does not need work.
 
-There will then be a series of actions for each field in the form, with a heading for the field title. Below the field title, you have the options:
-* Is missing action: select from No change, Mark as missing, Mark as not missing.
-* Is illegible action: select from No change, Mark as illegible, Mark as not illegible.
-* Edit values is a checkbox. Anything you enter in the field below will not be applied unless you also check this box.
-* And a field in which to input a new value for the field in the records.
+There are a series of actions for each field in the form, with a heading for the field title. Below the field title, you have the options:
+
+* **Is missing action:** select from No change, Mark as missing, Mark as not missing.
+* **Is illegible action:** select from No change, Mark as illegible, Mark as not illegible.
+* **Edit values** is a checkbox. Anything you enter in the field below will not be applied unless you also check this box.
+* And a field in which to input a **new value** for the field in the records.
 
 For the delete actions, a drawer will open on the right side of the screen telling you the number of items which will be deleted. Nothing will be deleted unless you click the red Confirm Delete button. This action cannot be undone. To opt out of deleting the items, click the X in the upper right corner of the deletion drawer. To confirm delete, check the "Are you sure" checkbox and then click Confirm Delete
 
