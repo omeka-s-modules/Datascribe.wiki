@@ -48,7 +48,23 @@ Click on Advanced Search takes you to a new page with a form where you can searc
 
 If you use more than one option on the form, the search will only return those items which meet all the criteria. For example, if your search was for `locked status: unlocked` and `status: in progress`, your search would only return items which were unlocked *and* in progress. 
 
-### Batch edit options
+### Batch actions
+You can edit some or all items using the item checkboxes and the batch edit option just above the items table. 
+
+To select specific items, click their checkboxes on (they will display with a checkmark filling the box). To select all the items _on a page_, click the checkbox in the header of the table. You can then use the dropdown at the top of the table to Edit Selected.
+
+Using the "Edit all" option will edit _all of the items in the dataset_, not just those on the current page.
+
+Once you click go, you will be taken to a new page. In the main area are the batch edit options. On the right of the window is a display with the titles of the items you are editing as well as a count of the total number of items being edited.
+
+* **Lock Action** a dropdown with the following options:
+   * No change
+   * Lock to me (current user)
+   * A header for the "Lock to transcriber" section, followed by a list of all transcriber users for you to select from.
+   * A header for the "Lock to reviewer" section, followed by a list of all reviewer users for you to select from.
+   * A header for the "Lock to admin" section, followed by a list of all admin users for you to select from.
+* **Review action* select from the dropdown to mark the items as approved or not approved.
+* **Priority action* selection from the dropdown to mark items as prioritized or not.
 
 ## Records browse
 The Records browse view shows you every record for all of the items in the dataset. 
