@@ -42,11 +42,11 @@ Click on Advanced Search takes you to a new page with a form where you can searc
     * Approved
 * Submitted Status: select from a dropdown which lists submitted in general, and then "submitted by" specific users of the project.
 * Reviewed Status: select from a dropdown which lists reviewed in general, and then "reviewed by" specific users of the project.
-* Locked states: select from a dropdown in which the options are locked or unlocked.
+* Locked status: select from a dropdown in which the options are locked or unlocked.
 * Search by Class: select from a dropdown of classes in your Omeka S installation.
 * Search by Template: select from a dropdown of templates in your Omeka S installation.
 
-Be aware that the search options build, rather than narrow down. For example, a search which includes both a reviewed status and a class will return items which meet *either* criteria.
+If you use more than one option on the form, the search will only return those items which meet all the criteria. For example, if your search was for `locked status: unlocked` and `status: in progress`, your search would only return items which were unlocked *and* in progress. 
 
 ### Batch edit options
 
