@@ -39,7 +39,12 @@ Above the work area are buttons for the following functions:
 * Layout buttons: toggle the media viewer and the form editor from side to side or top and bottom layout.
 * Guidelines button opens the dataset guidelines briefly as a pop up over the window, as an easily accessible quick reference. 
 
-The media viewer has five buttons which you can use to manipulate the image. You can zoom in and out, rotate left or right, and reset to the original view. If the viewer is small, try collapsing the Record actions drawer to increase the space available for the form and media.
+The **media viewer** has five buttons which you can use to manipulate the image. You can: 
+* zoom in and out,
+* rotate left or right, and 
+* reset to the original view. 
+
+If the viewer is small, try collapsing the Record actions drawer to increase the space available for the form and media.
 
 The form will display with fields as set by the project reviewers and admins. Possible form inputs include:
 * **Checkbox:** either check or uncheck as appropriate
