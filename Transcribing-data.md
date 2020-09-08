@@ -37,6 +37,7 @@ If the item has more than one piece of media (images), there will be two ways to
 Above the work area are buttons for the following functions:
 * Focus Mode: toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. 
 * Layout buttons: toggle the media viewer and the form editor from side to side or top and bottom layout.
+* Fast entry mode: toggles the checkboxes for "is missing," "is illegible" and "reset value" at the end of every value. This allows you to move more quickly through input when navigating by keyboard.
 * Guidelines button opens the dataset guidelines briefly as a pop up over the window, as an easily accessible quick reference. 
 
 The **media viewer** has five buttons which you can use to manipulate the image. You can: 
