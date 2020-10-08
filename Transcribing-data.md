@@ -7,7 +7,7 @@ You transcribe data by adding records to an item. Each record functions as a row
 
 If this is an item which is “new” you should see a message “No records found”
 
-On the right side of the window is a collapsible drawer with a series of actions:
+On the right side of the window is a drawer with a series of actions:
 * Lock action: a dropdown which limits which transcribers can edit a record. Options are:
    * No Change
    * Lock to me
