@@ -1,4 +1,6 @@
-To start transcribing data, go from the project through the dataset to the Items Browse for the dataset. The heading for the page should display the name of the dataset and the word “Items”.
+To start transcribing data, first navigate to the DataScribe tab under Modules in the left hand navigation of the Omeka S installation. This will take you to your [[dashboard|Home#dashboard]]. From there, click through to the project and [[dataset|Datasets]] you plan to work in, or click one of the navigation links under the My Projects section. 
+
+The heading for the page should display the name of the dataset and the word “Items”.
 
 Find the item to which you want to add records, and click on the title of that item. This should take you to a page for that item. 
 
