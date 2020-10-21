@@ -21,3 +21,23 @@ The header area for each table displays the name of the project followed by your
 Note that Omeka S global administrators will have access to transcriber and creator level actions on all projects, regardless of assigned role.
 
 ### Projects for which you are a reviewer
+Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
+
+For each dataset, you will see the following options and links:
+
+- Unlocked items: items which are not currently locked to any user. Click to see _New_ or _In progress_
+- My items: items locked to you. Click to see _New_, _In progress_, or _Not Approved_.
+- Items needing review: items which have been flagged as needing review. Click to see _All_ or _Needs my re-review_. 
+- Records needing review: any records (not items) which have been flagged for review. Click to see _All_. 
+
+<img src="http://datascribetest.chnm.org/dataphotos/datascribeDashAdmin.png" atl="Dashboard for a reviewer user, as described." width="50%">
+
+### Projects for which you are a transcriber
+Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
+
+For each dataset, you will see the following options and links:
+
+- Unlocked items: items which are not currently locked to any user. Click to see _New_ or _In progress_
+- My items: items locked to you. Click to see _New_, _In progress_, or _Not Approved_.
+
+<img src="http://datascribetest.chnm.org/dataphotos/datascribeDashTranscriber.png" atl="Dashboard for a transcriber user, as described." width="50%">
