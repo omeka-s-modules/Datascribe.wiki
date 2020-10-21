@@ -3,7 +3,7 @@ DataScribe Documentation
 * [Home](https://github.com/chnm/Datascribe-module/wiki/home)
 * [Before you create a project](https://github.com/chnm/Datascribe-module/wiki/Before-you-create-a-project)
 * [Dashboard](https://github.com/chnm/Datascribe-module/wiki/Dashboard)
-* [Add and manage projects](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project)
+* [Add project](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project)
     * [Managing datasets](https://github.com/chnm/Datascribe-module/wiki/Datasets)
 * [Browse items and records](https://github.com/chnm/Datascribe-module/wiki/Browse-views)
 * Transcribing
