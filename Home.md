@@ -3,3 +3,7 @@ DataScribe is a module for Omeka S which allows users to transcribe structured d
 # Note: DataScribe is still under development! This wiki is a work in progress!
 
 **DataScribe requires Omeka S version 3.0 or higher.**
+
+Install the module according to the standard instructions. Once the module is installed and active, it will appear in the left-hand navigation of your Omeka S installation, under the modules heading:
+
+![Omeka S navigation with a red arrow pointing to the label 'DataScribe' under the Modules heading](http://datascribetest.chnm.org/dataphotos/datascribe-nav-location.png)
