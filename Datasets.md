@@ -12,6 +12,8 @@ This will take you to the form to build a new dataset. There are fields for:
 * Guidelines: Instructions and useful information for transcribers of this dataset. 
 * Item Set (required): Select from a dropdown of item sets in the Omeka S install.
 
+<img src="http://datascribetest.chnm.org/dataphotos/datascribe-newdataset.png" alt="blank new data set page with options as described">
+
 Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
 
 Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.” 
@@ -29,7 +31,7 @@ On the Form Builder tab, you will see a drawer on the right with options for bui
 
 DataScribe has the following options on the form builder: Checkbox, Date, DateTime, Number, Radio, Select, Text, Textarea, and Time. Use the plus button to add a field of the desired kind to the form.
 
-Once you have multiple fields in the form, you can rearrange them using the up and down arrows to shift a property up or down one level. You can have as many fields in a form as you need to capture the information in your dataset.
+Once you have multiple fields in the form, you can rearrange them using the up and down arrows to shift a property up or down one level. You can also drag and drop fields into a new order using the three-lined handle on the far left of each field. You can have as many fields in a form as you need to capture the information in your dataset.
 
 ### Form options:
 Every field type in the form has the same four initial options:
@@ -105,6 +107,9 @@ In addition, each field type has its own options, as described below.
 * Default hour: select from a dropdown, 1-23
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
+
+Below is an example of the form builder with an active form. The Text field at the top, "Account with" is required, as indicated with a *. It is also the primary field, as indicated with a flag icon.
+<img src="http://datascribetest.chnm.org/dataphotos/datascribe-formbuilder1.png" alt="form builder tab with a form built out">
 
 ## Dataset actions
 Dataset actions are available from the dataset page. The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown. 
