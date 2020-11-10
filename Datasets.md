@@ -24,6 +24,7 @@ Once you have synced the dataset, you may need to reload the page in order to se
 
 ## Form builder
 In order to transcribe items in a dataset, you must build a form for the dataset.
+You may find it useful to have a reference image or outline of the data you're collecting when you build the form.  
 
 Use the action menu in the upper right corner to select “edit dataset,” which will take you to the Edit page. The edit page has two tabs, a general tab where you can edit the information you entered when adding the dataset. The second tab is where you build the form for the dataset. 
 
