@@ -1,4 +1,4 @@
-To create a new project, go to the DataScribe tab on the left-hand navigation of your Omeka S installation, under the heading modules. This will take you to the DataScribe dashboard.
+To create a new project, go to the DataScribe tab on the left-hand navigation of your Omeka S installation, under the heading modules. This will take you to the DataScribe dashboard. **Note** you must be a [supervisor or global administrator](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) on the Omeka S installation in order to create a new DataScribe project.
 
 Using the Actions dropdown in the upper right hand corner, select “Add new project”
 
