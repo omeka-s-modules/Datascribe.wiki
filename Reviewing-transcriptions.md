@@ -1,4 +1,11 @@
-A reviewer can look through transcriptions in progress at any point, however they may choose to wait until transcribers have flagged an item for review.
+## Why review
+
+Data must be reviewed and approved before it is exported from DataScribe. 
+DataScribe only exports from approved items; unapproved and invalid values will be null.
+
+## How to review
+
+The main objective of reviewing an item is to *approve* items which are ready for export, and to indicate which items need to be revised before they can be included in an export.  A reviewer can look through transcriptions in progress at any point, however they may choose to wait until transcribers have flagged an item for review.
 
 Note: reviewers can and should check individual records, but approval and review happens at the item level.
 
@@ -35,5 +42,5 @@ The rest of the drawer holds item actions, which are as follows:
 
 **Reviewer notes:** Reviewers can leave notes for the transcriber here. 
 
-## Flagging records during review
+### Flagging records during review
 Note that a reviewer can at any point go into a record and take the actions outlined in the adding/transcribing records options, such as flagging a record as “needs work”
