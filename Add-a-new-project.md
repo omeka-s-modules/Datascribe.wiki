@@ -4,7 +4,7 @@ Using the Actions dropdown in the upper right hand corner, select “Add new pro
 
 This will take you to a new page with two tabs: Configuration and Users.
 
-![New project page on the Configuration tab, no data yet entered](../images/addProject.png)
+[[/images/addProject.png|New project page on the Configuration tab, no data yet entered]]
 
 Under **Configuration** enter the Name of the DataScribe project (required) and a short description (optional). 
 
