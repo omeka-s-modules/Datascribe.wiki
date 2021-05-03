@@ -4,6 +4,8 @@ Using the Actions dropdown in the upper right hand corner, select “Add new pro
 
 This will take you to a new page with two tabs: Configuration and Users.
 
+![New project page on the Configuration tab, no data yet entered](../images/addProject.png)
+
 Under **Configuration** enter the Name of the DataScribe project (required) and a short description (optional). 
 
 On the **Users** tab you can select from existing users from the installation; add them to the project by clicking on them in the drawer on the right side of the window. Once you have added a user, they will appear in a table in the main work area for the tab. You can use the dropdown menu in their row to assign them a user role, either transcriber or reviewer (see below for more information on user roles). 
