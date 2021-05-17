@@ -2,7 +2,7 @@ DataScribe Documentation
 
 * [Home](https://github.com/chnm/Datascribe-module/wiki/home)
 * [Before you create a project](https://github.com/chnm/Datascribe-module/wiki/Before-you-create-a-project)
-    * [Sample project workflows](SampleWorkflow.md)
+    * [Sample project workflows](/SampleWorkflow.md)
 * [Dashboard](https://github.com/chnm/Datascribe-module/wiki/Dashboard)
 * [Add project](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project)
 * [Managing datasets](https://github.com/chnm/Datascribe-module/wiki/Datasets)
