@@ -34,9 +34,11 @@ Once you have multiple fields in the form, you can rearrange them using the up a
 
 ### Form options:
 Every field type in the form has the same four initial options:
+
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers
-* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified. A form can only have one primary field.
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+    * A form can only have one primary field.
 * Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
 
 In addition, each field type has its own options, as described below.
