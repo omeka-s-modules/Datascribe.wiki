@@ -34,7 +34,7 @@ DataScribe has the following options on the form builder: Checkbox, Date, DateTi
 
 Once you have multiple fields in the form, you can rearrange them using the up and down arrows to shift a property up or down one level. You can also drag and drop fields into a new order using the three-lined handle on the far left of each field. You can have as many fields in a form as you need to capture the information in your dataset.
 
-### Form options:
+## Form options:
 Every field type in the form has the same four initial options:
 
 * Field name (required): will display for transcribers
@@ -45,7 +45,7 @@ Every field type in the form has the same four initial options:
 
 In addition, each field type has its own options, as described below.
 
-#### Checkbox
+### Checkbox
 Create a checkbox option for the form. 
 ![Empty checkbox form block with fields as described](images/dsForm_checkbox.png)
 
@@ -118,39 +118,6 @@ Options are:
 
 ### Long forms
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259). 
-
-## Dataset actions
-Dataset actions are available from the dataset page. The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown. 
-
-### Browse toggle
-Depending on what your current browse view is, this will either display as “Browse records” or “Browse items”. Use this to toggle between the two views.
-
-### Edit dataset
-Editing the dataset presents you with a page  two tabs: General and Form Builder.
-
-The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use. The form builder is discussed above. 
-
-### Sync dataset
-Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set. Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items. 
-
-Syncing does not send any information from DataScribe to Omeka S.
-
-### Validate dataset
-Running the validation checks input in the records against settings you have in the form builder. For example, checking whether required fields are filled, whether numbers match the required format, and against any regular expressions you may have implemented. 
-
-Once you have run the validation, records with invalid values will be marked with a red alert, or exclamation point, on their browse rows. You will be able to filter by items and records “with values marked as invalid” in order to find them more quickly.
-
-You should validate periodically, after fields are added to the form, after field validation rules change, and before exporting the dataset.
-
-### Export dataset
-Export this dataset to a CSV file. Note that the file will only include records from approved items. Any invalid values will be given as “null” in the CSV. Running an export will overwrite any previous export file.
-
-Exported files are stored in the Omeka install. They are made available in the Dataset metadata drawer, at the bottom of the page, under the heading “Export file.” You will need to download the file in order to open it or save it locally; the link functions as a direct link to the file, and will either download or open when you click on it depending on your browser settings.
-
-An exported csv will have three columns in addition to the data created in the dataset form:
-* DataScribe item number: item number in the DataScribe dataset. Does not correspond to Omeka S item number.
-* DataScribe Record number: record number for that record in DataScribe. Record numbers are assigned across DataScribe as a whole, so an item may not have sequential record numbers. 
-* DataScribe Record Position: order of records within an item. If the insert before/after option has been used when editing or creating a record, the position number sequence may not match the record number sequence. For example, the records with positions 1, 2, 3, 4 could have record numbers 3, 4, 7, 5. 
 
 ## View dataset
 To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset. 
