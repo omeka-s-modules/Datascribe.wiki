@@ -1,3 +1,5 @@
+Brief text explaining what a data set is
+
 ## Add a dataset
 Once you have created a project, you can begin adding datasets to the project. A project can have many datasets or only one. 
 
@@ -43,7 +45,12 @@ Every field type in the form has the same four initial options:
 
 In addition, each field type has its own options, as described below.
 
-**Checkbox:** create a checkbox option for the form. Options are:
+#### Checkbox
+Create a checkbox option for the form. 
+![Empty checkbox form block with fields as described](images/dsForm_checkbox.png)
+
+Options are:
+
 * Checked value: set how this information exports. Defaults to 1.
 * Unchecked value: set how this information exports. Defaults to 0. 
 * Checked by default: checkbox
