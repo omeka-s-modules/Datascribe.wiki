@@ -26,11 +26,14 @@ Some fields allow you to use regular expressions (RegEx) to validate field entry
 In addition to these standard options, each field type has its own options.
 
 ### Checkbox
-Create a checkbox option for the form. 
-![Empty checkbox form block with fields as described](images/dsForm_checkbox.png)
+This creates a checkbox for the form 
 
 Options are:
-
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+    * A form can only have one primary field.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
 * Checked value: set how this information exports. Defaults to 1.
 * Unchecked value: set how this information exports. Defaults to 0. 
 * Checked by default: checkbox
