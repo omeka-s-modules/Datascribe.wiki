@@ -21,7 +21,7 @@ Every field type in the form has the same four initial options:
     * A form can only have one primary field.
 * Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
 
-Some fields allow you to use regular expressions (RegEx) to validate field entry. To learn how RegEx works, see [this Programming Historian tutorial](https://programminghistorian.org/en/lessons/understanding-regular-expressions). The module uses the RegEx library associated with Laminas.
+Some fields allow you to use regular expressions (RegEx) to validate field entry. To learn how RegEx works, see [this Programming Historian tutorial](https://programminghistorian.org/en/lessons/understanding-regular-expressions) and [RegEx 101](https://regex101.com). The module uses the RegEx library associated with Laminas.
 
 In addition to these standard options, each field type has its own options.
 
@@ -39,7 +39,7 @@ Options are:
 ### Date
 Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. Transcribers will select from a dropdown for the year, month, day, and hour, minute, and second. 
 
-Settings:
+Options are:
 
 * Minimum year: type in the year. If left blank, this will default on transcription to 100 years before the present year.
 * Maximum year: a free text entry box, for four digits. If left blank, this will default to the present year.
@@ -47,7 +47,10 @@ Settings:
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days. 
 
-**DateTime:** creates a field with both date and time entry options.  As with the Date option, all dates are in ISO 8601 format using the Gregorian calendar. 
+### DateTime
+Create  a field with both date and time entry options.  As with the Date option, all dates are in ISO 8601 format using the Gregorian calendar. 
+
+Options are:
 * Minimum year: type in the year. If left blank, this will default on transcription to 100 years before the present year.
 * Maximum year: a free text entry box, for four digits. If left blank, this will default to the present year.
 * Default year: set a default year for entry. Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
@@ -57,7 +60,10 @@ Settings:
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
 
-**Number:** this field only allows numeric data.
+### Number 
+This field only allows numeric data.
+
+Options are:
 * Minimum value: sets the minimum allowed value for this field.
 * Maximum value: sets the maximum allowed value for this field.
 * Stepping interval: sets the interval to which any entered data must adhere.
@@ -67,17 +73,26 @@ Settings:
 * Number input label: changes the label of the field.
 * Datalist: displays recommended options.
 
-**Radio:** creates a set of radio buttons with options for transcribers to choose from. 
+### Radio 
+Create a set of radio buttons with options for transcribers to choose from. 
+
+Options are:
 * Selection label
 * Options: enter the information for the radio buttons. Each option must be on a new line in the text area.
 * Default value: must match one of the options entered in the Options field.
 
-**Select:** creates a dropdown with options for transcribers to choose from, created by the form builder.
+### Select
+Create a dropdown with options for transcribers to choose from, created by the form builder.
+
+Options are:
 * Options: enter the information for the dropdown. Each option must be on a new line in the text area.
 * Default value: must match one of the above options.
 * Select label: Changes the label for the dropdown (not the information which appears in the dropdown)
 
-**Text:** a single line of text
+### Text
+Create a field for a single line of text
+
+Options are:
 * Minimum length: sets the minimum number of characters for this field.
 * Maximum length: sets the maximum number of characters for this field.
 * Placeholder: example value to display when the field is empty.
@@ -86,7 +101,10 @@ Settings:
 * Text input label: changes the display label for the field.
 * Datalist: displays recommended options
 
-**Textarea:** a field with space for multiple lines of text.
+### Textarea
+Create a field with space for multiple lines of text.
+
+Options are:
 * Rows: set the number of  visible rows for text
 * Minimum length: sets the minimum number of characters for this field.
 * Maximum length: sets the maximum number of characters for this field.
@@ -95,12 +113,15 @@ Settings:
 * Default value: set a default value for the field
 * Textarea label: changes the display label for the field.
 
-**Time:** creates a field which allows entry of time data (no date)
+### Time
+Create a field which allows entry of time data (no date)
+
+Options are:
 * Default hour: select from a dropdown, 1-23
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
 
-### Long forms
+## Long forms
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259). 
 
 ## View dataset

@@ -1,26 +1,26 @@
 Dataset actions are available from the dataset page. The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown. 
 
-### Browse toggle
+## Browse toggle
 Depending on what your current browse view is, this will either display as “Browse records” or “Browse items”. Use this to toggle between the two views.
 
-### Edit dataset
+## Edit dataset
 Editing the dataset presents you with a page  two tabs: General and Form Builder.
 
 The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use. The form builder is discussed above. 
 
-### Sync dataset
+## Sync dataset
 Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set. Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items. 
 
 Syncing does not send any information from DataScribe to Omeka S.
 
-### Validate dataset
+## Validate dataset
 Running the validation checks input in the records against settings you have in the form builder. For example, checking whether required fields are filled, whether numbers match the required format, and against any regular expressions you may have implemented. 
 
 Once you have run the validation, records with invalid values will be marked with a red alert, or exclamation point, on their browse rows. You will be able to filter by items and records “with values marked as invalid” in order to find them more quickly.
 
 You should validate periodically, after fields are added to the form, after field validation rules change, and before exporting the dataset.
 
-### Export dataset
+## Export dataset
 Export this dataset to a CSV file. Note that the file will only include records from approved items. Any invalid values will be given as “null” in the CSV. Running an export will overwrite any previous export file.
 
 Exported files are stored in the Omeka install. They are made available in the Dataset metadata drawer, at the bottom of the page, under the heading “Export file.” You will need to download the file in order to open it or save it locally; the link functions as a direct link to the file, and will either download or open when you click on it depending on your browser settings.

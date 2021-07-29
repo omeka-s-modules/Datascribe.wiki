@@ -15,6 +15,12 @@ Using the eye icon in the upper right corner, you can set the dataset as private
 
 Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.” 
 
+## Sync dataset
+
 To sync the dataset, either click the phrase “sync this dataset” or use the Actions menu in the upper right corner of the window and select the “Sync dataset” option. Syncing updates the dataset with the information from the items in the item set. For more on syncing once a dataset is populated, see below.
 
-Once you have synced the dataset, you may need to reload the page in order to see the items.
+Once you have synced the dataset, you may need to reload the page in order to see the items. 
+
+
+## View dataset
+To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset. 
