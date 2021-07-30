@@ -38,6 +38,10 @@ Options are:
 * Checked by default: checkbox
 * Checkbox label: set the label for the checkbox (separate from the field name)
 
+In the example below, 
+
+![Checkbox example](/images/dsForm_checkboxExample.png)
+
 ### Date
 Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. Transcribers will select from a dropdown for the year, month, day, and hour, minute, and second. 
 
