@@ -29,12 +29,11 @@ In addition to these standard options, each field type has its own options.
 This creates a checkbox for the form 
 
 Options are:
-* Field name (required): will display for transcribers
+* Field name (required): the name of the field will display in the transcription form.
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-    * A form can only have one primary field.
 * Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
-* Checked value: set how this information exports. Defaults to 1.
+* Checked value: use this to set how this information exports. Defaults to 1.
 * Unchecked value: set how this information exports. Defaults to 0. 
 * Checked by default: checkbox
 * Checkbox label: set the label for the checkbox (separate from the field name)
