@@ -38,9 +38,9 @@ Options are:
 * Checked by default: checkbox
 * Checkbox label: set the label for the checkbox (separate from the field name)
 
-In the example below, 
+The image below shows a checkbox in action from the transcriber's perspective. The field name is "Pastor's Residence" and the description is "check only if there is a residence...". The label for the checkbox is "Yes." The checked and unchecked values are not visible to thr transcriber.
 
-[[/images/dsForm_checkboxExample.png]]
+[[/images/dsForm_checkboxExample.png|Image as described]]
 
 ### Date
 Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. Transcribers will select from a dropdown for the year, month, day, and hour, minute, and second. 
@@ -67,7 +67,7 @@ Options are:
 * Default second: select from a dropdown (00-59)
 
 ### Number 
-This field only allows numeric data.
+This field only allows numeric data - users must enter numerals (1,2,3) not typed descriptions of numbers. 
 
 Options are:
 * Minimum value: sets the minimum allowed value for this field.
@@ -78,6 +78,10 @@ Options are:
 * Default value: set a default value for the field
 * Number input label: changes the label of the field.
 * Datalist: displays recommended options.
+
+The image below shows a number input on the transcription form. The field name is "Pounds" and the description is "first of three columns on right". The number field will only allow entry of numerals ("1") not numbers written as words ("one"). Clicking on the up or down arrows on the right of the number field will step up or down in the interval defined in the settings for this block.
+
+[[/images/dsForm_numberExample.png]]
 
 ### Radio 
 Create a set of radio buttons with options for transcribers to choose from. 
