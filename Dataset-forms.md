@@ -38,9 +38,9 @@ Options are:
 * Checked by default: checkbox
 * Checkbox label: set the label for the checkbox (separate from the field name)
 
-The image below shows a checkbox in action from the transcriber's perspective. The field name is "Pastor's Residence" and the description is "check only if there is a residence...". The label for the checkbox is "Yes." The checked and unchecked values are not visible to thr transcriber.
+The image below shows a checkbox in action from the transcriber's perspective. The field name is "Pastor's Residence" and the description is "check only if there is a residence...". The label for the checkbox is "Yes." The checked and unchecked values are not visible to the transcriber.
 
-[[/images/dsForm_checkboxExample.png|Image as described]]
+> [[/images/dsForm_checkboxExample.png|Image as described]]
 
 ### Date
 Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. Transcribers will select from a dropdown for the year, month, day, and hour, minute, and second. 
