@@ -79,6 +79,8 @@ Options are:
 * Number input label: changes the label of the field.
 * Datalist: displays recommended options.
 
+> [[/images/dsForm_number.png|Number block on a form building page with no input in any of the fields]]
+
 The image below shows a number input on the transcription form. The field name is "Pounds" and the description is "first of three columns on right". The number field will only allow entry of numerals ("1") not numbers written as words ("one"). Clicking on the up or down arrows on the right of the number field will step up or down in the interval defined in the settings for this block.
 
 > [[/images/dsForm_numberExample.png|Image as described]]
@@ -87,9 +89,16 @@ The image below shows a number input on the transcription form. The field name i
 Create a set of radio buttons with options for transcribers to choose from. 
 
 Options are:
-* Selection label
-* Options: enter the information for the radio buttons. Each option must be on a new line in the text area.
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+    * A form can only have one primary field.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Selection label: add a label for the radio button array.
+* Options: enter the label text for the radio buttons. Each text must be on a new line in the text area.
 * Default value: must match one of the options entered in the Options field.
+
+> [[/images/dsForm_radio.png|Radio block on a form  building page with no input in any of the fields]]
 
 ### Select
 Create a dropdown with options for transcribers to choose from, created by the form builder.
@@ -103,6 +112,8 @@ Options are:
 * Options: enter the text for each choice to appear in the dropdown. Each option must be on a new line in the text area.
 * Default value: must match one of the above options.
 * Select label: Changes the label for the dropdown menu. If nothing is entered, the dropdown is labeled with "Select."
+
+> [[/images/dsForm_select.png|Select block on a form  building page with no input in any of the fields]]
 
 In this example, the field name is Transaction type and the yellow asterisk next to the name indicates that it is a required field. The description is "Debit (dr) or Credit." The select label has not been changed, so the menu is just called "select". The dropdown menu is open and shows the default option "No selection" along with options to select Debit or Credit.
 
