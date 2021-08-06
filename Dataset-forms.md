@@ -38,20 +38,31 @@ Options are:
 * Checked by default: checkbox
 * Checkbox label: set the label for the checkbox (separate from the field name)
 
+> [[/images/dsForm_checkbox.png|Empty checkbox field block]]
+
 The image below shows a checkbox in action from the transcriber's perspective. The field name is "Pastor's Residence" and the description is "check only if there is a residence...". The label for the checkbox is "Yes." The checked and unchecked values are not visible to the transcriber.
 
 > [[/images/dsForm_checkboxExample.png|Image as described]]
 
 ### Date
-Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. Transcribers will select from a dropdown for the year, month, day, and hour, minute, and second. 
+Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. 
+
+Transcribers select from a dropdown for the year, month, day, and hour, minute, and second. 
 
 Options are:
 
-* Minimum year: type in the year. If left blank, this will default on transcription to 100 years before the present year.
-* Maximum year: a free text entry box, for four digits. If left blank, this will default to the present year.
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers when they are doing data entry.
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Minimum year: Set the earliest year which a transcriber can select from the dropdown. Enter a four digit year (YYYY)
+    * If left blank, this will default on transcription to 100 years before the present year.
+* Maximum year: Set the latest year which a transcriber can select. Enter a four digit year (YYYY). 
+    * If left blank, this will default to the present year.
 * Default year: set a default year for entry. Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days. 
+
+> [[/images/dsForm_date.png|Empty date field block]]
 
 ### DateTime
 Create  a field with both date and time entry options.  As with the Date option, all dates are in ISO 8601 format using the Gregorian calendar. 
