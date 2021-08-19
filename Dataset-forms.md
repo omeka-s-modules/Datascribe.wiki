@@ -19,7 +19,8 @@ Every field type in the form has the same four initial options:
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
     * A form can only have one primary field.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 
 Some fields allow you to use regular expressions (RegEx) to validate field entry. To learn how RegEx works, see [this Programming Historian tutorial](https://programminghistorian.org/en/lessons/understanding-regular-expressions) and [RegEx 101](https://regex101.com). The module uses the RegEx library associated with Laminas.
 
@@ -32,7 +33,8 @@ Options are:
 * Field name (required): the name of the field will display in the transcription form.
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Checked value: use this to set how this information exports. Defaults to 1.
 * Unchecked value: set how this information exports. Defaults to 0. 
 * Checked by default: checkbox
@@ -52,7 +54,8 @@ Options are:
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers when they are doing data entry.
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Minimum year: Set the earliest year which a transcriber can select from the dropdown. Enter a four digit year (YYYY)
     * If left blank, this will default in the transcription view to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
 * Maximum year: Set the latest year which a transcriber can select. Enter a four digit year (YYYY). 
@@ -77,12 +80,13 @@ Options are:
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers when they are doing data entry.
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Minimum year: enter the minimum year in four digit format (YYYY). 
-    If left blank, this will default in the transcription view to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
+    * If left blank, this will default in the transcription view to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
 * Maximum year: set the latest year a transcriber can select. If left blank, this will default to the present year.
 * Default year: set a default year for entry. 
-    Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
+    * Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days. 
 * Default hour: select from a dropdown, 1-23
@@ -104,7 +108,8 @@ Options are:
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers when they are doing data entry.
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Minimum value: sets the minimum allowed value for this field.
 * Maximum value: sets the maximum allowed value for this field.
 * Stepping interval: sets the interval to which any entered data must adhere.
@@ -129,12 +134,8 @@ Options are:
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers when they are doing data entry.
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
-* Field name (required): will display for transcribers
-* Field description: will display for transcribers
-* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-    * A form can only have one primary field.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Selection label: add a label for the radio button array.
 * Options: enter the label text for the radio buttons. 
     * Each option must be on a new line in the text area.
@@ -157,8 +158,8 @@ Options are:
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
-    * A form can only have one primary field.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Selection label: Changes the label for the dropdown menu. If nothing is entered, the dropdown is labeled with "Select."
 * Options: enter the text for each choice to appear in the dropdown. 
     * Each option must be on a new line in the text area.
@@ -174,6 +175,7 @@ Select and Radio have similar functions; the select dropdown will not allow tran
 
 > [[/images/dsForm_radioSelectCompare.png|Radio and Select blocks stacked in that order. The Radio block has options labeled with the written numbers One through Eight, displayed over two lines. The Select block dropdown is set to "No selection". ]]
 
+---
 
 ### Text
 Create a field for a single line of text.
@@ -183,7 +185,8 @@ Options are:
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
     * A form can only have one primary field.
-* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Minimum length: sets the minimum number of characters for this field.
 * Maximum length: sets the maximum number of characters for this field.
 * Placeholder: example value to display when the field is empty.
@@ -198,6 +201,11 @@ Options are:
 Create a field with space for multiple lines of text.
 
 Options are:
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
 * Rows: set the number of  visible rows for text
 * Minimum length: sets the minimum number of characters for this field.
 * Maximum length: sets the maximum number of characters for this field.
@@ -212,6 +220,11 @@ Options are:
 Create a field which allows entry of time data (no date)
 
 Options are:
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. 
+    * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid. 
 * Default hour: select from a dropdown, 1-23
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
