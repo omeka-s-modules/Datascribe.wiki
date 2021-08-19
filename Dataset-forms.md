@@ -42,46 +42,58 @@ Options are:
 
 The image below shows a checkbox in action from the transcriber's perspective. The field name is "Pastor's Residence" and the description is "check only if there is a residence...". The label for the checkbox is "Yes." The checked and unchecked values are not visible to the transcriber.
 
-> [[/images/dsForm_checkboxExample.png|Image as described]]
+> [[/images/dsForm_checkboxExample.png|Checkbox block in a transcription form, as described]]
 
 ### Date
-Create a date field using the Gregorian calendar to recreate ISO 8601 formatted dates. 
-
-Transcribers select from a dropdown for the year, month, day, and hour, minute, and second. 
+Create a date field (using the Gregorian calendar) which will be exported in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601). 
 
 Options are:
 
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers when they are doing data entry.
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
 * Minimum year: Set the earliest year which a transcriber can select from the dropdown. Enter a four digit year (YYYY)
-    * If left blank, this will default on transcription to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
+    * If left blank, this will default in the transcription view to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
 * Maximum year: Set the latest year which a transcriber can select. Enter a four digit year (YYYY). 
     * If left blank, this will default to the present year, regardless of the minimum year.
-* Default year: set a default year for entry. Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
+* Default year: set a default year for entry. 
+    * The year selection is a dropdown, so if you have a very 
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days. 
 
 > [[/images/dsForm_date.png|Empty date field block]]
 
-In the example below, the field name is simply "Date". The asterisk next to the field name indicates that this is a requred field. The year and month dropdowns have already been selected to 1800 and August. Note that the month dropdown uses the full written name of the month - "August" - rather than a short form like "08" or "Aug". The number selection option is open, showing the dates in order starting with 1 (not 01).
+In the example below, the field name is simply "Date". The yellow asterisk next to the field name indicates that this is the primary field for this form. The year and month dropdowns have already been selected to 1800 and August. Note that the month dropdown uses the full written name of the month - "August" - rather than a short form like "08" or "Aug". The number selection option is open, showing the dates in order starting with 01.
 
-> [[/images/dsForm_dateExample.png|Date field block in a form as described.]]
+> [[/images/dsForm_dateExample.png|Date field block in a transcription form, as described.]]
 
 ---
 
 ### DateTime
-Create  a field with both date and time entry options.  As with the Date option, all dates are in ISO 8601 format using the Gregorian calendar. 
+Create  a field with both date and time entry options.  As with the Date option, all dates are will be exported in [ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601) using the Gregorian calendar. Transcribers select from a dropdown for the year, month, day, and hour, minute, and second. 
 
 Options are:
-* Minimum year: type in the year. If left blank, this will default on transcription to 100 years before the present year.
-* Maximum year: a free text entry box, for four digits. If left blank, this will default to the present year.
-* Default year: set a default year for entry. Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers when they are doing data entry.
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
+* Minimum year: enter the minimum year in four digit format (YYYY). 
+    If left blank, this will default in the transcription view to 100 years before the present year. If you want to set a range longer than that, you *must* enter a minumum year.
+* Maximum year: set the latest year a transcriber can select. If left blank, this will default to the present year.
+* Default year: set a default year for entry. 
+    Years appear as dropdowns; you can place this at the start or in the middle of your time span. Not required.
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days. 
 * Default hour: select from a dropdown, 1-23
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
+
+> [[/images/dsForm_dateTime.png|Empty date-time field block]]
+
+In the example below, the field name is "Start time" and the description explains that time should be entered to the hour and minute, with the second included only if known. The year, month, day, and hour inputs have been selected to display 1950 April 08, hour 19. Note that the hour dropdown is in 24-hour time, not an am/pm display. 
+
+> [[/images/dsForm_dateTimeExample.png|Date-time block in a transcription form, as described]]
 
 ### Number 
 This field only allows numeric data - users must enter numerals (1,2,3) not typed descriptions of numbers. 
