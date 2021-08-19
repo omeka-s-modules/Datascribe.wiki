@@ -95,10 +95,16 @@ In the example below, the field name is "Start time" and the description explain
 
 > [[/images/dsForm_dateTimeExample.png|Date-time block in a transcription form, as described]]
 
+---
+
 ### Number 
 This field only allows numeric data - users must enter numerals (1,2,3) not typed descriptions of numbers. 
 
 Options are:
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers when they are doing data entry.
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
 * Minimum value: sets the minimum allowed value for this field.
 * Maximum value: sets the maximum allowed value for this field.
 * Stepping interval: sets the interval to which any entered data must adhere.
@@ -114,20 +120,35 @@ The image below shows a number input on the transcription form. The field name i
 
 > [[/images/dsForm_numberExample.png|Image as described]]
 
+---
+
 ### Radio 
-Create a set of radio buttons with options for transcribers to choose from. 
+Create a set of radio buttons with options from which transcribers can select a single response. 
 
 Options are:
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers when they are doing data entry.
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
 * Field name (required): will display for transcribers
 * Field description: will display for transcribers
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
     * A form can only have one primary field.
 * Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid.
 * Selection label: add a label for the radio button array.
-* Options: enter the label text for the radio buttons. Each text must be on a new line in the text area.
-* Default value: must match one of the options entered in the Options field.
+* Options: enter the label text for the radio buttons. 
+    * Each option must be on a new line in the text area.
+* Default value: must match one of the options entered in the options field.
 
-> [[/images/dsForm_radio.png|Radio block on a form  building page with no input in any of the fields]]
+This image shows a radio block with entries in the options field to show that each option must be on a new line.
+
+> [[/images/dsForm_radio.png|Radio block on a form building page. The field name is "Transaction type" and the options field has two entries, "Debit (dr)" and "Contra (cr)".]]
+
+This image shows the transcriber's view of the above radio field. The field name is Transaction type, with a description of "Dr or Contra (Cr)". Each line in the options table appears as a separate radio button: "Debit (dr)" or "Contra (cr)" with the additional option of "No selection" set as active. 
+
+> [[/images/dsForm_radioExample.png|Radio block in transcription view, as described]]
+
+When there are more options than can fit on one line for the transcription view, the radio block will wrap buttons (see the Select example for more information). 
 
 ### Select
 Create a dropdown with options for transcribers to choose from, created by the form builder.
@@ -138,20 +159,31 @@ Options are:
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
     * A form can only have one primary field.
 * Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
-* Options: enter the text for each choice to appear in the dropdown. Each option must be on a new line in the text area.
+* Selection label: Changes the label for the dropdown menu. If nothing is entered, the dropdown is labeled with "Select."
+* Options: enter the text for each choice to appear in the dropdown. 
+    * Each option must be on a new line in the text area.
 * Default value: must match one of the above options.
-* Select label: Changes the label for the dropdown menu. If nothing is entered, the dropdown is labeled with "Select."
 
 > [[/images/dsForm_select.png|Select block on a form  building page with no input in any of the fields]]
 
 In this example, the field name is Transaction type and the yellow asterisk next to the name indicates that it is a required field. The description is "Debit (dr) or Credit." The select label has not been changed, so the menu is just called "select". The dropdown menu is open and shows the default option "No selection" along with options to select Debit or Credit.
 
-> [[/images/dsForm_selectOpen.png|Image as described]]
+> [[/images/dsForm_selectExample.png|Image as described]]
+
+Select and Radio have similar functions; the select dropdown will not allow transcribers to set more than one option using keyboard commands. The Select block may be preferable when there are a large number of options to list. In this example, the Radio and Select blocks have the same options. The Radio block has wrapped to show all eight radio buttons, while the Select block remains a basic dropdown regardless of the number of options.
+
+> [[/images/dsForm_radioSelectCompare.png|Radio and Select blocks stacked in that order. The Radio block has options labeled with the written numbers One through Eight, displayed over two lines. The Select block dropdown is set to "No selection". ]]
+
 
 ### Text
-Create a field for a single line of text
+Create a field for a single line of text.
 
 Options are:
+* Field name (required): will display for transcribers
+* Field description: will display for transcribers
+* Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
+    * A form can only have one primary field.
+* Field is required: checkbox. Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invlaid. 
 * Minimum length: sets the minimum number of characters for this field.
 * Maximum length: sets the maximum number of characters for this field.
 * Placeholder: example value to display when the field is empty.
@@ -159,6 +191,8 @@ Options are:
 * Default value: set a default value for the field
 * Text input label: changes the display label for the field.
 * Datalist: displays recommended options
+
+> [[/images/dsForm_text.png|Image as described]]
 
 ### Textarea
 Create a field with space for multiple lines of text.
@@ -171,6 +205,8 @@ Options are:
 * Regex pattern: set a regular expression pattern which the field input must match. 
 * Default value: set a default value for the field
 * Textarea label: changes the display label for the field.
+
+> [[/images/dsForm_textarea.png|Image as described]]
 
 ### Time
 Create a field which allows entry of time data (no date)
