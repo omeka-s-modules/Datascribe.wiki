@@ -10,8 +10,6 @@ On the Form Builder tab, you will see a drawer on the right with options for bui
 
 DataScribe has the following options on the form builder: Checkbox, Date, DateTime, Number, Radio, Select, Text, Textarea, and Time. Use the plus button to add a field of the desired kind to the form.
 
-Once you have multiple fields in the form, you can rearrange them using the up and down arrows to shift a property up or down one level. You can also drag and drop fields into a new order using the three-lined handle on the far left of each field. You can have as many fields in a form as you need to capture the information in your dataset.
-
 ## Form options:
 Every field type in the form has the same four initial options:
 
@@ -187,15 +185,19 @@ Options are:
     * A form can only have one primary field.
 * Field is required: checkbox. 
     * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
-* Minimum length: sets the minimum number of characters for this field.
-* Maximum length: sets the maximum number of characters for this field.
+* Text input label: adds the display label for the text entry area.
+* Minimum length: sets the minimum number of characters which a transcriber can enter.
+* Maximum length: sets the maximum number of characters which a transcriber can enter.
 * Placeholder: example value to display when the field is empty.
 * Regex pattern: set a regular expression pattern which the field input must match. 
 * Default value: set a default value for the field
-* Text input label: changes the display label for the field.
-* Datalist: displays recommended options
+* Datalist: displays recommended options for entry. Each option must be on a new line. 
 
-> [[/images/dsForm_text.png|Image as described]]
+> [[/images/dsForm_text.png|An empty text block on the form builder page]]
+
+This image shows that the text field has a single-line entry area. The descrption, input label, and placeholder have all been populated with text reflecting their purposes. 
+
+> [[/images/dsForm_textExample.png|A text field on the trascription view. The field name is "Text", with a subheading reading "description of this field's purpose". Below that is a text entry field with placeholder text in light gray italics and a label of "Input label". ]]
 
 ### Textarea
 Create a field with space for multiple lines of text.
@@ -206,15 +208,19 @@ Options are:
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
 * Field is required: checkbox. 
     * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid.
-* Rows: set the number of  visible rows for text
-* Minimum length: sets the minimum number of characters for this field.
-* Maximum length: sets the maximum number of characters for this field.
+* Textarea label: changes the display label for the field. 
+* Rows: set the number of  visible rows for text. If left blank, this defaults to three rows. 
+* Minimum length: sets the minimum number of characters which a transcriber can enter.
+* Maximum length: sets the maximum number of characters which a transcriber can enter.
 * Placeholder: example value to display when the field is empty.
 * Regex pattern: set a regular expression pattern which the field input must match. 
-* Default value: set a default value for the field
-* Textarea label: changes the display label for the field.
+* Default value: set a default value for the field.
 
-> [[/images/dsForm_textarea.png|Image as described]]
+> [[/images/dsForm_textarea.png|An empty textarea block on the form builder page]]
+
+This image shows a textarea field with the default height of three rows. The placeholder, label, and descriptions have been populated with text which reflects their purpose.
+
+> [[/images/dsForm_textareaExample.png|Textarea block on the transcription page. The text entry area has gray italics reading "placeholder text" in the upper left corner.]]
 
 ### Time
 Create a field which allows entry of time data (no date)
@@ -225,14 +231,37 @@ Options are:
 * Field is primary: checkbox to set whether this is the primary field, ie the field by which the record is identified.
 * Field is required: checkbox. 
     * Note that if a field is marked as required and is left blank by a transcriber, it will be marked as invalid. 
-* Default hour: select from a dropdown, 1-23
+* Default hour: select from a dropdown (1-23)
 * Default minute: select from a dropdown (00-59)
 * Default second: select from a dropdown (00-59)
+
+> [[/images/dsForm_time.png|Time form block on the form builder page, no inputs in any of the options.]]
+
+This image shows a time block in the transcription view with the dropdowns set to 20:20:54, or 54 seconds past 8:20 pm. 
+
+> [[/images/dsForm_timeExample.png|Image as described.]]
+
+## Save options
+At any time when you are building or editing a form, you can save your progress. 
+
+The "Save and..." button in the upper-left corner of the browser window opens to reveal two options:
+
+* *Save and Return to dataset items* will save your changes and return you to the browse view of the [items](/browse-views.md) in your dataset.
+* *Save and Continue editing dataset* will save your changes and reload the page, keeping you on the Form Builder tab. A green banner should appear near the top of the page with the message that the dataset has been edited.
+
+## Editing fields
+
+To edit existing fields after you have saved a 
+
+### Change field order
+Once you have multiple field blocks in a form, you can change the order of the fields in two ways:
+
+**Drag and drop** the fields by clicking on the triple-bar icon on the far left of the field block, then dragging the block to the location you want it to appear.
+
+Click the **up and down arrows** on the 
 
 ## Long forms
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259). 
 
-## View dataset
-To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset. 
 
 

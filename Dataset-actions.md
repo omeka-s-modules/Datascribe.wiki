@@ -6,7 +6,9 @@ Depending on what your current browse view is, this will either display as “Br
 ## Edit dataset
 Editing the dataset presents you with a page  two tabs: General and Form Builder.
 
-The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use. The form builder is discussed above. 
+The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use. 
+
+The Form Builder tab allows you to [add or edit the form for your dataset](../Dataset-forms.md)
 
 ## Sync dataset
 Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set. Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items. 
