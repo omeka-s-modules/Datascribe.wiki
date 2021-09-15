@@ -251,14 +251,21 @@ The "Save and..." button in the upper-left corner of the browser window opens to
 
 ## Editing fields
 
-To edit existing fields after you have saved a 
+As you are building your form, you can save and continue to edit. 
+
+Once you have saved your form, you can return to edit it at any time by going to the dataset page and clicking "edit dataset". From there you can select the Form Builder tab.
+
+When you edit each field, you have access to all of the same options as when you added it. 
+If a field is collapsed - showing up only as a gray bar - click the arrow on the right end of the bar to expand the field and edit it.
+
+> [[/images/dsForm_expandField.png|Close up of the a single field with a red circle around the expand toggle button.]]
 
 ### Change field order
 Once you have multiple field blocks in a form, you can change the order of the fields in two ways:
 
 **Drag and drop** the fields by clicking on the triple-bar icon on the far left of the field block, then dragging the block to the location you want it to appear.
 
-Click the **up and down arrows** on the 
+Click the **up and down arrows** on each field in order to move it exactly one spot higher or lower in the field order. It will move above or below the field immediately adjacent.
 
 ## Long forms
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259). 
