@@ -4,7 +4,7 @@ The heading for the page should display the name of the dataset and the word “
 
 Find the item to which you want to add records, and click on the title of that item. This should take you to a page for that item. 
 
-## Adding a record
+## Working with records
 You transcribe data by adding records to an item. Each record functions as a row in a spreadsheet might. 
 
 If this is an item which is “new” you should see a message “No records found”
@@ -31,7 +31,9 @@ To add a record as a reviewer or admin, simply click the “Add new record” bu
 
 This takes you to a page with the form for that dataset, the page(s) for the item, and a Record actions drawer on the right with options for item flags and notes.
 
-## Transcribing
+## Transcribe
+When you 
+
 The central area of the window will contain the data form, the media to be transcribed, and (if there are already records for this item) a table with existing records for this item. 
 
 If the item has more than one piece of media (images), there will be two ways to navigate the media, located just above the media display. Use the page dropdown to select which page you want (displayed by media title), or use the pagination buttons to click through one by one.
