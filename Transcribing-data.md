@@ -60,7 +60,7 @@ The **Guidelines** button opens the guidelines for transcribing the dataset; the
 
 ### Media viewer controls
 
-> [[images/dsTrsc_mediaControls.png/Close up of the pagination and media viewer controls, with red labels for each of the corresponding features]]
+> [[images/dsTrsc_mediaControls.png|Close up of the pagination and media viewer controls, with red labels for each of the corresponding features]]
 
 If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (labeled A in the above image), or you use the pagination buttons to click through one by one (labeled B in the above image).
 
