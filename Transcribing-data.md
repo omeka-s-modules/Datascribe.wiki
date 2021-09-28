@@ -35,6 +35,8 @@ The transcription view in DataScribe inlcudes the central work area (with the me
 
 By default, the central work area loads with the media to the right of the transcription form. 
 
+> [[/images/dsTrsc_basicView.png|Transcription view of DataScribe, record actions drawer open.]]
+
 ### Work area options
 If the item already has at least one record, the top of the central work area will include a collapsable area to display previous records. A table with next records will show up below the work area. These tables can serve as a helpful reference when you are working with an item with a large number of records.
 
@@ -44,8 +46,11 @@ Above the work area are buttons for the following functions:
 * Layout buttons
 * Guidelines button opens the dataset guidelines briefly as a pop up over the window, as an easily accessible quick reference. 
 
+> [[/images/dsTrsc_workButtons.png|close up of the work area options, including a toggle area for previous records and the buttons described above.]]
+
 **Focus mode** toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. The image below shows the same size browser window in normal and focus modes. 
-> [[/images/dsTran_focusModeCompare.png|Two screenshots of the same datascribe view. In focus mode the transcription area takes up the entire window. In regular, the transcription area is sandwiched between vertical columns for the Omeka S navigation and the record actions drawer.]]
+
+> [[/images/dsTrsc_focusModeCompare.png|Two screenshots of the same datascribe view. In focus mode the transcription area takes up the entire window. In regular, the transcription area is sandwiched between vertical columns for the Omeka S navigation and the record actions drawer.]]
 
 **Fast entry** mode hides the checkboxes for  "is missing," "is illegible" and "reset value". It allows you to move more quickly through form entry, particularly when using keyboard navigation. 
 
