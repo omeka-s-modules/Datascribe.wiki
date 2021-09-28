@@ -85,7 +85,8 @@ See the form builder page for more information on these options.
 
 Required fields are marked with a red asterisk. If you do not enter information in a required field, DataScribe will mark the field - and the record - as invlaid. 
 
-Every field type for the form offers the following checkbox options, in addition to the field input:
+Every field type for the form offers a series of checkbox options in addition to the input. How these are applied will vary by project. *Check your guidelines!* If you are still unclear, contact a reviewer or the project lead.
+
 * Is missing: use when there is no data available for this property, as directed by the project guidelines. 
    * If there are no guidelines, contact your project administrator before using this setting.
    * Note that leaving a field blank results in a “null” value (see below)
