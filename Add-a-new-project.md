@@ -18,4 +18,4 @@ There are two user roles in DataScribe. They do not correspond to Omeka S user r
 * **Transcribers:** can create transcription records after locking an item to their account. They cannot review or approve records.
 * **Reviewers:** can create transcription records, and can review and approve records and items created by others.
 
-Note that Omeka S Global Admins have access to all projects even without a user role for that specific project. 
+Note that Omeka S [Global Admins](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) have access to all projects even without a user role for that specific project. 
