@@ -267,7 +267,11 @@ Once you have multiple field blocks in a form, you can change the order of the f
 
 **Drag and drop** the fields by clicking on the triple-bar icon on the far left of the field block, then dragging the block to the location you want it to appear.
 
-Click the **up and down arrows** on each field in order to move it exactly one spot higher or lower in the field order. It will move above or below the field immediately adjacent.
+Click the **up and down arrows** on each field in order to move it exactly one spot higher or lower in the field order. It will move above or below the field immediately adjacent. 
+
+In the image below, the A arrow points to the drag and drop icon and the B arrow points to the up and down arrows. 
+
+> [[/images/dsForm_fieldMove.png|Three fields in the form builder. The A and B arrows are in red.]]
 
 ## Long forms
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259). 
