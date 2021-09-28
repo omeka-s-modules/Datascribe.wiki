@@ -36,7 +36,7 @@ The transcription view in DataScribe inlcudes the central work area (with the me
 By default, the central work area loads with the media to the right of the transcription form. 
 
 ### Work area options
-If the item already has at least one record, the top of the central work area will include a collapsible area to display previous records. This can be helpful if you are working with an item with many records per item.
+If the item already has at least one record, the top of the central work area will include a collapsable area to display previous records. A table with next records will show up below the work area. These tables can serve as a helpful reference when you are working with an item with a large number of records.
 
 Above the work area are buttons for the following functions:
 * Focus mode 
@@ -44,13 +44,14 @@ Above the work area are buttons for the following functions:
 * Layout buttons
 * Guidelines button opens the dataset guidelines briefly as a pop up over the window, as an easily accessible quick reference. 
 
-Focus mode toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. 
+**Focus mode** toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. The image below shows the same size browser window in normal and focus modes. 
+> [[/images/dsTran_focusModeCompare.png|Two screenshots of the same datascribe view. In focus mode the transcription area takes up the entire window. In regular, the transcription area is sandwiched between vertical columns for the Omeka S navigation and the record actions drawer.]]
 
-Fast entry mode hides the checkboxes for  "is missing," "is illegible" and "reset value". It allows you to move more quickly through form entry, particularly when using keyboard navigation. 
+**Fast entry** mode hides the checkboxes for  "is missing," "is illegible" and "reset value". It allows you to move more quickly through form entry, particularly when using keyboard navigation. 
 
-The Layout buttons toggle the arrangement of the 
+The **Layout** buttons toggle the arrangement of the media viewer in relation to the form entry. Whichever button is lighter is currently active. the horizontal arrow (-) places the media viewer to the left of the transcription form. The vertical arrow (|) puts the media viewer above the transcription form. 
 
-The Guidelines button opens the guidelines for transcribing the dataset; these open as a dialog box over the transcription window, so you won't lose any changes. 
+The **Guidelines** button opens the guidelines for transcribing the dataset; these open as a dialog box over the transcription window, so you won't lose any changes. 
 
 If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (displayed by media title), or you use the pagination buttons to click through one by one.
 
