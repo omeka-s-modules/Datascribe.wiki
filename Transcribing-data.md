@@ -58,12 +58,16 @@ The **Layout** buttons toggle the arrangement of the media viewer in relation to
 
 The **Guidelines** button opens the guidelines for transcribing the dataset; these open as a dialog box over the transcription window, so you won't lose any changes. 
 
-If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (displayed by media title), or you use the pagination buttons to click through one by one.
+### Media viewer controls
+
+> [[images/dsTrsc_mediaControls.png/Close up of the pagination and media viewer controls, with red labels for each of the corresponding features]]
+
+If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (labeled A in the above image), or you use the pagination buttons to click through one by one (labeled B in the above image).
 
 The **media viewer** has five buttons which you can use to manipulate the image. You can: 
-* zoom in and out (magnifying glass buttons),
-* rotate left or right (circular arrow buttons), and 
-* reset to the original view. 
+* zoom in and out (magnifying glass buttons, labeled C above),
+* rotate left or right (circular arrow buttons, labeled D above), and 
+* reset to the original view (labeled E above). 
 
 If the area for viewing media is very small, you can try the follow options. First, use the arrow button on the edge of the Record actions drawer to collapse the drawer. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window. 
 
