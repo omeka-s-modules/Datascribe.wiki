@@ -92,6 +92,7 @@ Every field type for the form offers a series of checkbox options in addition to
    * Note that leaving a field blank results in a “null” value (see below)
    * Examples of how you might use this include damage to the original document causing that part of the page to be physically missing, or this field left blank by whoever originally filled out the paperwork. 
 * Is illegible: use to indicate illegible entries in the original form or data.
+* Reset value will revert this value to the default options when you save your changes. When checked, you cannot interact with the data entry options for this field.
 
 A note on null values: Null values will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid
 
