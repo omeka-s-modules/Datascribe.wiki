@@ -1,12 +1,12 @@
-To start transcribing data, first navigate to the DataScribe tab under Modules in the left hand navigation of the Omeka S installation. This will take you to your [[dashboard|Home#dashboard]]. From there, click through to the project and [[dataset|Datasets]] you plan to work in, or click one of the navigation links under the My Projects section. 
+Transcibing in DataScribe happens at the record level. Each record will become a row in the csv export of the dataset. 
 
-The heading for the page should display the name of the dataset and the word “Items”.
+Depending on the original data, an item might have one record or many records. In both cases, you must add a record in order to transcribe data. 
 
-Find the item to which you want to add records, and click on the title of that item. This should take you to a page for that item. 
+From the DataScribe dasboard, you will need to navigate to the item view for the dataset. You can open a project and then the [[dataset|Datasets]] you want to transcribe, or you can click one of the navigation links under the My Projects section. 
+
+Find the item to which you want to add records, and click on the title of that item. This should take you to a page for that item's records. This will take you to the *record browse* for that item. 
 
 ## Working with records
-You transcribe data by adding records to an item. Each record functions as a row in a spreadsheet might. 
-
 If this is an item which is “new” you should see a message “No records found”
 
 On the right side of the window is a drawer with a series of actions:
@@ -29,28 +29,39 @@ To add a record as a transcriber, you must first lock the item to you:
 
 To add a record as a reviewer or admin, simply click the “Add new record” button in the upper right corner of the window.
 
-This takes you to a page with the form for that dataset, the page(s) for the item, and a Record actions drawer on the right with options for item flags and notes.
 
 ## Transcribe
-When you 
+The transcription view in DataScribe inlcudes the central work area (with the media and transcription form) and a record actions drawer on the right. 
 
-The central area of the window will contain the data form, the media to be transcribed, and (if there are already records for this item) a table with existing records for this item. 
+By default, the central work area loads with the media to the right of the transcription form. 
 
-If the item has more than one piece of media (images), there will be two ways to navigate the media, located just above the media display. Use the page dropdown to select which page you want (displayed by media title), or use the pagination buttons to click through one by one.
+### Work area options
+If the item already has at least one record, the top of the central work area will include a collapsible area to display previous records. This can be helpful if you are working with an item with many records per item.
 
 Above the work area are buttons for the following functions:
-* Focus Mode: toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. 
-* Layout buttons: toggle the media viewer and the form editor from side to side or top and bottom layout.
-* Fast entry mode: toggles the checkboxes for "is missing," "is illegible" and "reset value" at the end of every value. This allows you to move more quickly through input when navigating by keyboard.
+* Focus mode 
+* Fast entry mode
+* Layout buttons
 * Guidelines button opens the dataset guidelines briefly as a pop up over the window, as an easily accessible quick reference. 
 
+Focus mode toggles between standard view and a full-window view which hides the Omeka S navigation and the right-hand drawer. This gives more room for the media viewer and the form editor. 
+
+Fast entry mode hides the checkboxes for  "is missing," "is illegible" and "reset value". It allows you to move more quickly through form entry, particularly when using keyboard navigation. 
+
+The Layout buttons toggle the arrangement of the 
+
+The Guidelines button opens the guidelines for transcribing the dataset; these open as a dialog box over the transcription window, so you won't lose any changes. 
+
+If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (displayed by media title), or you use the pagination buttons to click through one by one.
+
 The **media viewer** has five buttons which you can use to manipulate the image. You can: 
-* zoom in and out,
-* rotate left or right, and 
+* zoom in and out (magnifying glass buttons),
+* rotate left or right (circular arrow buttons), and 
 * reset to the original view. 
 
-If the viewer is small, try collapsing the Record actions drawer to increase the space available for the form and media.
+If the area for viewing media is very small, you can try the follow options. First, use the arrow button on the edge of the Record actions drawer to collapse the drawer. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window. 
 
+### Transcription forms
 The form will display with fields as set by the project reviewers and admins. Possible form inputs include:
 * **Checkbox:** either check or uncheck as appropriate
 * **Date:** three dropdowns, one each for year, month (text not numeric), and day.
@@ -59,6 +70,8 @@ The form will display with fields as set by the project reviewers and admins. Po
 * **Number:** a field in which you can only enter numbers. When the field is active, there is an up-down toggle on the right side which you can use to step the number up or down in predetermined increments. 
 * **Select:** dropdown with options set by the form builder.
 * **Text:** either a single line of text, or a large area for longer text.
+
+See the form builder page for more information on these options. 
 
 Required fields are marked with a red asterisk. If you do not enter information in a required field, DataScribe will mark the field - and the record - as invlaid. 
 
