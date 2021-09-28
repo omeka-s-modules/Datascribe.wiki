@@ -173,6 +173,8 @@ Select and Radio have similar functions; the select dropdown will not allow tran
 
 > [[/images/dsForm_radioSelectCompare.png|Radio and Select blocks stacked in that order. The Radio block has options labeled with the written numbers One through Eight, displayed over two lines. The Select block dropdown is set to "No selection". ]]
 
+If you are using [Custom Vocab](https://omeka.org/s/modules/CustomVocab/) for you Omeka items, you can manually duplicate the options into a select dropdown for DataScribe. Copy and paste the the [list from the Custom Vocab configuration](https://omeka.org/s/docs/user-manual/modules/customvocab/#create-a-custom-vocab) into the options textarea for the select field.
+
 ---
 
 ### Text
