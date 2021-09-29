@@ -96,14 +96,19 @@ Every field type for the form offers a series of checkbox options in addition to
 
 A note on null values: Null values will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid
 
-If you have already created records for this item, they will show up in expandable tables in the main work area. Previous records show up above the media viewer and form editor; next records show up below. These records display with all of their information, including record id number. 
 
 ### Record actions
 The record actions drawer has status checkboxes for record, as well as space for transcribers and reviewers to communicate with each other about the record.
 
-The “Needs review” checkbox is available to transcribers and reviewers. This box should be checked when the record is ready to review, or as indicated by your project’s workflow. 
+You can expand or collapse the record actions drawer by clicking on the right arrow button ( > ) in the border area between the workspace and the drawer.
 
-The “Needs work” checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved.
+> [[/images/dsTrsc_recordActions.png|Record actions drawer with the right arrow visible and no actions on any of the fields described below. ]]
+
+
+
+The “Needs review” checkbox is intended for transcribers to use in order to flag a record for their reviewers. Remember that approval happens at *the item level* so the "review" flag on a *record* should be used to request help. Use the Transcriber notes text box to leave a note for the reviewer to explain why you have flagged the record.
+
+The “Needs work” checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved. Use the 
 
 If this is at least the second record for this item, you can adjust the record position using the position dropdown. By default, a record is added immediately following the previous created record. Record position allows you to insert a missed row if needed. The initial position dropdown offers three options:
 * Default position
