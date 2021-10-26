@@ -95,7 +95,7 @@ The form will display with fields as set by the project reviewers and admins. Po
 * **Select:** dropdown with options set by the form builder.
 * **Text:** either a single line of text, or a large area for longer text.
 
-See the [form builder page](/Dataset-forms) for more information on these options.
+See the [form builder page](https://github.com/chnm/Datascribe-module/wiki/Dataset-forms#form-options) for more information on these options.
 
 Required fields are marked with a red asterisk. If you do not enter information in a required field, DataScribe will mark the field - and the record - as invalid.
 
@@ -116,7 +116,7 @@ The record actions drawer has status checkboxes for record, as well as space for
 
 You can expand or collapse the record actions drawer by clicking on the right arrow button ( > ) in the border area between the workspace and the drawer.
 
-> [[/images/dsTrsc_recordActions.png|Record actions drawer with the right arrow visible and no actions on any of the fields described below. ]]
+> [[/images/dsTrsc_recordActions.png|Record actions drawer with the right arrow visible and no actions on any of the fields described below.]]
 
 The “Needs review” checkbox is intended for transcribers to use in order to flag a record for their reviewers. Remember that approval happens at *the item level* so the "review" flag on a *record* should be used to request help. Use the Transcriber notes text box to leave a note for the reviewer to explain why you have flagged the record.
 
