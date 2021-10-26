@@ -1,7 +1,10 @@
 ## Why review
 
-Data must be reviewed and approved before it is exported from DataScribe. 
+Data must be reviewed and approved before it is exported from DataScribe.
+
 DataScribe only exports from approved items; unapproved and invalid values will be null.
+
+Note that approval happens at the *item* level, not at the *record* level. However, reviewers can leave notes and feedback at the record level for transcribers.
 
 ## How to review
 
@@ -15,9 +18,11 @@ When reviewing an item, reviewers can go into the individual records and take th
 
 At the item level, reviewers see all records entered for an item, and can take action in the Item Status & Actions drawer on the right side of the window. The top of the drawer has a section for the Item Status - if reviewing, this will likely read “needs review”.
 
+> [[/images/dsTrRev_actions.png|Item actions drawer. The item needs review and is locked to Megan-Editor. The submission status gives the date last submitted. The notes fields are empty.]]
+
 The rest of the drawer holds item actions, which are as follows:
 
-**Lock Action:** starts with a message indicating the most recent lock action, including which user locked the item and the timestamp that they did so. There is a dropdown with the following options:
+**Lock status:** starts with a message indicating the most recent lock action, including which user locked the item and the timestamp that they did so. There is a dropdown with the following options:
 
 * [No change]
 * Unlock
@@ -26,25 +31,25 @@ The rest of the drawer holds item actions, which are as follows:
 * Lock to reviewer, followed by a list of all reviewers on the project
 * Lock to admin, followed by a list of all global admins for the Omeka S installation.
 
-**Submit action:** starts with a message indicating the most recent submit action, including which user took the action and the timestamp that they did so. There is a dropdown with the following options:
+**Submission status:** starts with a message indicating the most recent submit action, including which user took the action and the timestamp that they did so. There is a dropdown with the following options:
 
 * [No change]
 * Mark as not submitted
 
-**Review action:** starts with a message indicating the most recent review action, including which user took the action and the timestamp that they did so. There is a dropdown with the following options:
+**Review status:** starts with a message indicating the most recent review action, including which user took the action and the timestamp that they did so. There is a dropdown with the following options:
 
 * [no change]
 * Mark as approved - use to indicate that the item’s records are approved and ready to be exported or otherwise used.
 * Mark as not approved - indicates that there are issues with the item or records. 
 
-**Priority action:** starts with a message indicating the most recent priority action, including which user took the action and the timestamp that they did so. You can sort by priority when looking at all items. There is a dropdown with the following options:
+**Priority status:** starts with a message indicating the most recent priority action, including which user took the action and the timestamp that they did so. You can sort by priority when looking at all items. There is a dropdown with the following options:
 
 * [no change]
 * Either “Mark as prioritized” or “mark as not prioritized”, depending on the current status of the item. 
 
 **Transcriber notes:** any notes from the transcriber will appear here.
 
-**Reviewer notes:** Reviewers can leave notes for the transcriber here. 
+**Reviewer notes:** reviewers can leave notes for the transcriber here. 
 
 ### Flagging records during review
 
