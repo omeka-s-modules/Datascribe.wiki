@@ -4,6 +4,8 @@ Each dataset should have the same data model. Each dataset has its own form; in 
 
 To add a dataset, go to the Project view for your project, then select “Add new dataset” from the dropdown in the upper right corner of the browser window. 
 
+> [[/images/dsDataset_addButton.png|Close up of buttons to edit project and add dataset. A red arrow points to the add dataset button]]
+
 This will take you to the form to build a new dataset. There are fields for:
 
 * Name (required): a name for the dataset
@@ -13,7 +15,9 @@ This will take you to the form to build a new dataset. There are fields for:
 
 Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
 
-Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.” 
+> [[/images/dsDataset_addNew.png|An empty form for a new dataset with fields as described.]]
+
+Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.”
 
 ## Sync dataset
 
