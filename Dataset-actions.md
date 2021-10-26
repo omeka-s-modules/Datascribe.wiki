@@ -10,7 +10,7 @@ Editing the dataset presents you with a page  two tabs: General and Form Builder
 
 The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use.
 
-The Form Builder tab allows you to [add or edit the form for your dataset](Dataset-forms.md)
+The Form Builder tab allows you to [add or edit the form for your dataset](Dataset-forms)
 
 ## Sync dataset
 

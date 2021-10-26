@@ -22,4 +22,5 @@ To sync the dataset, either click the phrase “sync this dataset” or use the 
 Once you have synced the dataset, you may need to reload the page in order to see the items. 
 
 ## View dataset
+
 To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset. 

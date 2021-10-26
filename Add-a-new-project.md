@@ -1,10 +1,12 @@
-To create a new project, go to the DataScribe tab on the left-hand navigation of your Omeka S installation, under the heading modules. This will take you to the DataScribe dashboard. **Note** you must be a [supervisor or global administrator](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) on the Omeka S installation in order to create a new DataScribe project.
+To create a new project, go to the DataScribe tab on the left-hand navigation of your Omeka S installation, under the heading modules. This will take you to the DataScribe dashboard. 
+
+**Note** you must be a [supervisor or global administrator](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) on the Omeka S installation in order to create a new DataScribe project.
 
 Using the Actions dropdown in the upper right hand corner, select “Add new project”
 
 This will take you to a new page with two tabs: Configuration and Users.
 
-[[/images/addProject.png|New project page on the Configuration tab, no data yet entered]]
+> [[/images/addProject.png|New project page on the Configuration tab, no data yet entered]]
 
 Under **Configuration** enter the Name of the DataScribe project (required) and a short description (optional). 
 
@@ -13,6 +15,7 @@ On the **Users** tab you can select from existing users from the installation; a
 To create the project, click Add in the upper right-hand corner of the window. 
 
 ## User roles
+
 There are two user roles in DataScribe. They do not correspond to Omeka S user roles.
 
 * **Transcribers:** can create transcription records after locking an item to their account. They cannot review or approve records.

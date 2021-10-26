@@ -7,6 +7,7 @@ At the top of the dashboard page are two buttons. Browse projects will take you 
 The dashboard has two content areas: a table of All Projects and a series of tables for My Projects. 
 
 ## All projects
+
 This table lists all of the projects in DataScribe. The table has two columns, one for the project title and one for the project's creator.
 
 Clicking on the project title will take you to the datasets browse for that page. 
@@ -14,13 +15,15 @@ Clicking on the project title will take you to the datasets browse for that page
 Clicking on the creator's name will take you to the Omeka S admin page for that [user](https://omeka.org/s/docs/user-manual/admin/users/), and out of the DataScribe module functions.
 
 ## My projects
-The my projects area will display a table for each project which you have created or to which you have been [added as a reviewer or transcriber](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project#user-roles). The actions you see in this area will depend on your DataScribe project roles. 
+
+The my projects area will display a table for each project which you have created or to which you have been [added as a reviewer or transcriber](Add-a-new-project#user-roles). The actions you see in this area will depend on your DataScribe project roles. 
 
 The header area for each table displays the name of the project followed by your role in parentheses. For example, it might say "Structured Data Project (Owner/Reviewer)" or "Census records (Transcriber)"
 
 Note that Omeka S global administrators will have access to transcriber and creator level actions on all projects, regardless of assigned role.
 
 ### Projects for which you are a reviewer
+
 Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
 
 For each dataset, you will see the following options and links:
@@ -31,6 +34,7 @@ For each dataset, you will see the following options and links:
 - Records needing review: any records (not items) which have been flagged for review. Click to see _All_. 
 
 ### Projects for which you are a transcriber
+
 Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
 
 For each dataset, you will see the following options and links:
