@@ -2,12 +2,12 @@ Dashboard
 
 When you navigate to the DataScribe tab under “Modules” in the Omeka S admin interface, the first thing you see will be your dashboard. This offers you quick links to browse existing projects, add a new project, and take action on your projects and work thus far. 
 
-At the top of the dashboard page are two buttons. Browse projects will take you to the project browse page. Add new project will start the process of [adding a new project](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project). 
+At the top of the dashboard page are two buttons. Browse projects will take you to the project browse page. Add new project will start the process of [[adding a new project|add-a-new-project]]. 
 
 The dashboard has two content areas: a table of All Projects and a series of tables for My Projects. 
 
 ## All projects
-This table lists all of the projects in Datascribe. The table has two columns, one for the project title and one for the project's creator.
+This table lists all of the projects in DataScribe. The table has two columns, one for the project title and one for the project's creator.
 
 Clicking on the project title will take you to the datasets browse for that page. 
 
