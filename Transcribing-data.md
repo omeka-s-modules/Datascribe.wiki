@@ -99,7 +99,7 @@ See the [form builder page](https://github.com/chnm/Datascribe-module/wiki/Datas
 
 Required fields are marked with a red asterisk. If you do not enter information in a required field, DataScribe will mark the field - and the record - as invalid.
 
-Every field type for the form offers a series of checkbox options in addition to the input. How these are applied will vary by project. *Check your guidelines!* If you are still unclear, contact a reviewer or the project lead.
+Every field type for the form offers a series of checkbox options in addition to the input. How these are applied will vary by project. *Check your guidelines!* If you are still unclear, contact a reviewer or the project lead. Note that these are DataScribe workflow flags - they do not show up in the exported csv files of the data.
 
 * Is missing: use when there is no data available for this property, as directed by the project guidelines.
   * If there are no guidelines, contact your project administrator before using this setting.
@@ -108,7 +108,8 @@ Every field type for the form offers a series of checkbox options in addition to
 * Is illegible: use to indicate illegible entries in the original form or data.
 * Reset value will revert this value to the default options when you save your changes. When checked, you cannot interact with the data entry options for this field.
 
-A note on null values: Null values will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid
+A note on null values: Null values for required fields will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid. 
+
 
 ### Record actions
 
