@@ -119,21 +119,24 @@ You can expand or collapse the record actions drawer by clicking on the right ar
 
 > [[/images/dsTrsc_recordActions.png|Record actions drawer with the right arrow visible and no actions on any of the fields described below.]]
 
-The “Needs review” checkbox is intended for transcribers to use in order to flag a record for their reviewers. Remember that approval happens at *the item level* so the "review" flag on a *record* should be used to request help. Use the Transcriber notes text box to leave a note for the reviewer to explain why you have flagged the record.
+The **“Needs review”** checkbox is intended for transcribers to use in order to flag a record for their reviewers. Remember that approval happens at *the item level* so the "review" flag on a *record* should be used to request help. Use the Transcriber notes text box to leave a note for the reviewer to explain why you have flagged the record.
 
-The “Needs work” checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved. Use the
+The **“Needs work”** checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved. Use the
 
-If this is at least the second record for this item, you can adjust the record position using the position dropdown. By default, a record is added immediately following the previous created record. Record position allows you to insert a missed row if needed. The initial position dropdown offers three options:
+If this is at least the second record for this item, you can adjust the record position using the **position dropdown**. By default, a record is added immediately following the previous created record. Record position allows you to insert a missed row if needed. The initial position dropdown offers three options:
 
 * Default position
 * Insert before
 * Insert after.
 
 If you choose “insert before” or “insert after”, a second dropdown will appear with all the records in this item, giving their record number and primary field.
+
 NB: record numbers are assigned by DataScribe across all projects and datasets. Therefore it is entirely possible for an item to have non-sequential record numbers (for example: 1,2 ,3, 5, 16, 17, 20).
 Select the appropriate record from the dropdown, changes will be applied when you save.
 
-There are two open text boxes, one for transcriber notes and one for reviewer notes. These are visible in the record metadata.
+There are two open **text boxes**, one for transcriber notes and one for reviewer notes. These are visible in the record metadata.
+
+### Save options
 
 When you have completed transcribing the record, use the save button in the upper right corner. You have three options:
 
