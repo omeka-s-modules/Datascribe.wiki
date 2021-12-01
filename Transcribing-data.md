@@ -1,14 +1,18 @@
 Transcribing in DataScribe happens at the record level. Each record will become a row in the csv export of the dataset.
 
-Depending on the original data, an item might have one record or many records. In both cases, you must add a record in order to transcribe data.
+Depending on the original data, an item might have one record or many records. In either cases, you must add at least one record in order to transcribe data.
 
-From the DataScribe dashboard, you will need to navigate to the item view for the dataset. You can open a project and then the [[dataset|Datasets]] you want to transcribe, or you can click one of the navigation links under the My Projects section.
+## Working with records
 
-Find the item to which you want to add records, and click on the title of that item. This should take you to a page for that item's records. This will take you to the *record browse* for that item.
+You access records through the items to which they are attached. There are two ways to get to the items in a dataset from the DataScribe dashboard. From the *My Projects* section of the dashboard, use the appropriate link to move to unlocked items or your items. You can also click on the name of a project from the All Projects or My Projects section, and then select the [[dataset|Datasets]] you want to transcribe. 
 
-### Working with records
+Once you are viewing the Items (the breadcrumb in the header should read Dashboard > Projects > Datasets > Items), click on the title of the item to which you want to add records. This should take you to a page for that item's records - the *record browse* for that item.
+
+### Adding or editing a record
 
 If this is an item which is “new” you should see a message “No records found”
+
+> [[/images/dsTrsc_addRecord.png|Record view with no added records.]]
 
 On the right side of the window is a drawer with a series of actions:
 
@@ -109,7 +113,6 @@ Every field type for the form offers a series of checkbox options in addition to
 * Reset value will revert this value to the default options when you save your changes. When checked, you cannot interact with the data entry options for this field.
 
 A note on null values: Null values for required fields will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid. 
-
 
 ### Record actions
 
