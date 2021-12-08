@@ -69,7 +69,7 @@ The **Guidelines** button opens the guidelines for transcribing the dataset; the
 
 ### Media viewer controls
 
-If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (labeled A below), or you use the pagination buttons to click through one by one (labeled B below).
+If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (labeled A below), or you use the pagination buttons to click through one by one (labeled B below). Changing the page in the media viewer will not reset anything else on the browser page; it is safe to shift between media pages while transcribing.
 
 The **media viewer** has five buttons which you can use to manipulate the image. You can:
 
