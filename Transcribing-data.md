@@ -139,7 +139,7 @@ Select the appropriate record from the dropdown, changes will be applied when yo
 
 There are two open **text boxes**, one for transcriber notes and one for reviewer notes. These are visible in the record metadata.
 
-### Save options
+## Save options
 
 When you have completed transcribing the record, use the save button in the upper right corner. You have three options:
 
