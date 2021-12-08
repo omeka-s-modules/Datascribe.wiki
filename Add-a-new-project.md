@@ -16,9 +16,11 @@ To create the project, click Add in the upper right-hand corner of the window.
 
 ## User roles
 
-There are two user roles in DataScribe. They do not correspond to Omeka S user roles.
+There are two user roles in DataScribe:
 
 * **Transcribers:** can create transcription records after locking an item to their account. They cannot review or approve records.
 * **Reviewers:** can create transcription records, and can review and approve records and items created by others.
 
-Note that Omeka S [Global Admins](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) have access to all projects even without a user role for that specific project. 
+These roles do not correspond to Omeka S [user roles](https://omeka.org/s/docs/user-manual/admin/users/), however each user much exist as an Omeka S user in order to be added to a DataScribe project. Note that Omeka S [Global Admins](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) have access to all projects even without a user role for that specific project.
+
+If you are creating Omeka S user accounts for people who will *only* be transcribing in DataScribe, and not working with Omeka S, we recommend assigning them the Researcher level role in Omeka S. They will still be able to interact with  DataScribe once added to a project.
