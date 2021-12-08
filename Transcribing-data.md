@@ -69,7 +69,9 @@ The **Guidelines** button opens the guidelines for transcribing the dataset; the
 
 ### Media viewer controls
 
-If the item has more than one piece of media (images), you can page through the media using the tools just above the media display area. You can either use the page dropdown to select which page you want (labeled A below), or you use the pagination buttons to click through one by one (labeled B below). Changing the page in the media viewer will not reset anything else on the browser page; it is safe to shift between media pages while transcribing.
+If the item has more than one piece of media, there will be **pagination** tools above the media display area. 
+
+You can either use the page dropdown to select which page you want (labeled A below), or you use the pagination buttons to click through one by one (labeled B below). Changing the page in the media viewer will not reset anything else on the browser page; it is safe to shift between media pages while transcribing.
 
 The **media viewer** has five buttons which you can use to manipulate the image. You can:
 
@@ -85,7 +87,7 @@ The **media viewer** has five buttons which you can use to manipulate the image.
 * D. image rotation
 * E. reset to original zoom and rotation.
 
-If the area for viewing media is very small, you can try the follow options. First, use the arrow button on the edge of the Record actions drawer to collapse the drawer. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window.
+If the area for viewing media is very small, you can try the follow options. First, use the arrow icon on the edge of the *Record actions* drawer to collapse the drawer. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window.
 
 ### Transcription forms
 
