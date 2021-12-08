@@ -97,11 +97,11 @@ The form will display with fields as set by the project reviewers and admins. Po
 * **Date:** three dropdowns, one each for year, month (text not numeric), and day.
 * **DateTime:** a series of dropdowns, which allow you to enter a date and time. Dropdown menus exist for year, month, day, hour, minute, and second. The hours are given in 24 hour time.
 * **Time:** three dropdowns, for hour, minute, and second. The hours are given in 24 hours time.
-* **Number:** a field in which you can only enter numbers. When the field is active, there is an up-down toggle on the right side which you can use to step the number up or down in predetermined increments.
+* **Number:** a field in which you can only enter integers. When the field is active, there is an up-down toggle on the right side which you can use to step the number up or down in predetermined increments.
 * **Select:** dropdown with options set by the form builder.
 * **Text:** either a single line of text, or a large area for longer text.
 
-See the [form builder page](https://github.com/chnm/Datascribe-module/wiki/Dataset-forms#form-options) for more information on these options.
+See the [form builder page](https://github.com/chnm/Datascribe-module/wiki/Dataset-forms#form-options) for more information on these options. Note that if you put the wrong data type into a field (for example, text in a number field), the record will be marked as invalid.
 
 Required fields are marked with a red asterisk. If you do not enter information in a required field, DataScribe will mark the field - and the record - as invalid.
 
