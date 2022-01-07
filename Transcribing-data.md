@@ -8,13 +8,11 @@ You access records through the items to which they are attached. There are two w
 
 Once you are viewing the Items (the breadcrumb in the header should read Dashboard > Projects > Datasets > Items), click on the title of the item to which you want to add records. This should take you to a page for that item's records - the *record browse* for that item.
 
-### Adding or editing a record
+If this is an item which is “New” you should see a message “No records found”
 
-If this is an item which is “new” you should see a message “No records found”
+On the right side of the window is a drawer with actions and information about the item. At the top of this drawer, under the section headed "Item actions" is a message with the current status of the item. For an item with no records, this should say "Item status: New".
 
-> [[/images/dsTrsc_addRecord.png|Record view with no added records.]]
-
-On the right side of the window is a drawer with a series of actions:
+The full range of options on the item are:
 
 * Lock action: a dropdown which limits which transcribers can edit a record. Options are:
   * No Change
@@ -28,13 +26,29 @@ On the right side of the window is a drawer with a series of actions:
 * Transcriber notes: a place where transcribers can add notes on the item for the reviewers
 * Reviewer notes: a place where reviewers can add notes on the items, for transcribers or other reviewers.
 
+Reviewer and super users will see this view:
+
+> [[/images/dsTrsc_addRecord.png|Item view with all of these options available]]
+
+Depending on your role in the project, your options in the drawer will vary.
+
+Transcribers are able to use the "Lock status" drop down to lock a new item to themselves.
+
+Transcriber view before an item is locked:
+
+> [[/images/dsTrsc_addRecordT.png|Item view for transcribers. The only action they can take is to lock the item to themselves or back out of the item.]]
+
+### Adding or editing a record
+
+Reviewers and Omeka S Superusers can add a record simply by clicking the "add a record" button in the upper right corner of the browser window. 
+
 To add a record as a transcriber, you must first lock the item to you:
 
 1. In the drawer on the right, use the Lock Action dropdown to select “Lock to me”
 1. Click the Save button in the upper right corner of the window.
 1. The page will reload and you should see a button to Add new record next to the Save button.
 
-To add a record as a reviewer or admin, simply click the “Add new record” button in the upper right corner of the window.
+Once an item is locked to a transcriber, they are able to use the lock and submission status dropdowns and add text in the Transcriber notes field.
 
 ## Transcribe
 
