@@ -150,7 +150,9 @@ If this is at least the second record for this item, you can adjust the record p
 
 If you choose “insert before” or “insert after”, a second dropdown will appear with all the records in this item, giving their record number and primary field.
 
-NB: record numbers are assigned by DataScribe across all projects and datasets. Therefore it is entirely possible for an item to have non-sequential record numbers (for example: 1,2 ,3, 5, 16, 17, 20).
+> [[/images/dsTrsc_recordInsert.png|Close up of the position dropdown. "Insert after" has been selected, and there is a second dropdown open to show three records with their numbers and primary fields]]
+
+Note that record numbers are assigned by DataScribe across all projects and datasets. Therefore it is entirely possible for an item to have non-sequential record numbers (for example: 1,2 ,3, 5, 16, 17, 20).
 Select the appropriate record from the dropdown, changes will be applied when you save.
 
 There are two open **text boxes**, one for transcriber notes and one for reviewer notes. These are visible in the record metadata.
