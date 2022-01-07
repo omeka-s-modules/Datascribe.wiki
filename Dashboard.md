@@ -1,8 +1,8 @@
 ## Dashboard
 
-When you navigate to the DataScribe tab under “Modules” in the Omeka S admin interface, the first thing you see will be your dashboard. This offers you quick links to browse existing projects, add a new project, and take action on your projects and work thus far. 
+When you navigate to the DataScribe tab under “Modules” in the Omeka S admin interface, the first thing you see will be your dashboard. This offers you quick links to browse existing projects, add a new project, and take action on your projects and work thus far.
 
-At the top of the dashboard page are two buttons. Browse projects will take you to the project browse page. Add new project will start the process of [[adding a new project|add-a-new-project]]. 
+At the top of the dashboard page are two buttons. Browse projects will take you to the project browse page. Add new project will start the process of [[adding a new project|add-a-new-project]].
 
 The dashboard has two content areas: a table of All Projects and a series of tables for My Projects.
 
@@ -12,7 +12,7 @@ The dashboard has two content areas: a table of All Projects and a series of tab
 
 This table lists all of the projects in DataScribe. The table has two columns, one for the project title and one for the project's creator.
 
-Clicking on the project title will take you to the datasets browse for that page. 
+Clicking on the project title will take you to the datasets browse for that page.
 
 Clicking on the creator's name will take you to the Omeka S admin page for that [user](https://omeka.org/s/docs/user-manual/admin/users/), and out of the DataScribe module functions.
 
@@ -26,20 +26,24 @@ Note that Omeka S global administrators will have access to transcriber and crea
 
 #### Projects for which you are a reviewer
 
-Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
+Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page.
 
 For each dataset, you will see the following options and links:
 
 - Unlocked items: items which are not currently locked to any user. Click to see _New_ or _In progress_
 - My items: items locked to you. Click to see _New_, _In progress_, or _Not Approved_.
-- Items needing review: items which have been flagged as needing review. Click to see _All_ or _Needs my re-review_. 
-- Records needing review: any records (not items) which have been flagged for review. Click to see _All_. 
+- Items needing review: items which have been flagged as needing review. Click to see _All_ or _Needs my re-review_.
+- Records needing review: any records (not items) which have been flagged for review. Click to see _All_.
+
+> [[/images/dsDash_reviewer.png|Close up of dataset view for a project on which the user is a reviewer, showing the options as described]]
 
 #### Projects for which you are a transcriber
 
-Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page. 
+Each project will have a section with the title of a dataset in the project. This acts as a link to the dataset's page.
 
 For each dataset, you will see the following options and links:
 
 - Unlocked items: items which are not currently locked to any user. Click to see _New_ or _In progress_
 - My items: items locked to you. Click to see _New_, _In progress_, or _Not Approved_.
+
+> [[/images/dsDash_transcriber.png|Close up of dataset view for a project on which the user is a transcriber, showing the options as described]]
