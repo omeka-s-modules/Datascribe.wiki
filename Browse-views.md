@@ -37,6 +37,8 @@ You can filter items by review status, review needs, and your interactions with 
 
 Using the advanced search button, which is located between the pagination indicator and the items table, you can perform an advanced search of items in this dataset.
 
+![Advanced search form with options as described below, no inputs](images/dsItem_AdvSearch.png)
+
 Click on Advanced Search takes you to a new page with a form where you can search by one, a few, or all of the following options:
 
 * Status: select from a dropdown of
@@ -45,11 +47,21 @@ Click on Advanced Search takes you to a new page with a form where you can searc
   * Needs Review
   * Not Approved
   * Approved
-* Submitted Status: select from a dropdown which lists submitted in general, and then "submitted by" specific users of the project.
-* Reviewed Status: select from a dropdown which lists reviewed in general, and then "reviewed by" specific users of the project.
-* Locked status: select from a dropdown in which the options are locked or unlocked.
-* Search by Class: select from a dropdown of classes in your Omeka S installation.
-* Search by Template: select from a dropdown of templates in your Omeka S installation.
+* Submitted Status: dropdown menu, select submitted or not submitted
+* Reviewed Status: dropdown menu, select reviewed or not reviewed.
+* Locked status: dropdown menu, select locked or unlocked.
+* Transcriber notes status: dropdown menu, select has notes or has no notes.
+* Reviewer notes stats: dropdown menu, select has notes or has no notes.
+* Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for items in this dataset.
+* Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for items in this dataset.
+
+**Omeka item** the following fields will search the Omeka items associated with the DataScribe items in this dataset. The results page will be the *dataset items*. in DataScribe, not the Omeka items.
+
+* Search full-text: runs a full-text search on all of the text for every item in the installation.
+* Search by value:  search for a term or phrase which you enter The first selector allows you to specify a property to search. The second selector allows you to set the relationship the property has with the value. Finally, there is a text field for you to enter the value you want the property to have.
+* Search by class: select a class by which to search from the dropdown menu
+* Search by template: select a resource template from the dropdown. Templates are arranged by owner, then alphabetically. 
+* Search by item set: select from a dropdown of item sets.
 
 If you use more than one option on the form, the search will only return those items which meet all the criteria. For example, if your search was for `locked status: unlocked` and `status: in progress`, your search would only return items which were unlocked *and* in progress.
 
