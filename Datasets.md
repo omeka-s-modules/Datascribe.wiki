@@ -38,13 +38,15 @@ To view a dataset, go to the project of which it is a part. The project has a ta
 
 Dataset actions are available from the dataset page (the same page where you see the items in the dataset). The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
 
+> [[/images/dsDataset_actions.png|the top half of a Dataset view, with the dropdown menu of dataset actions open.]]
+
 ### Browse toggle
 
 Depending on what your current browse view is, this will either display as “Browse records” or “Browse items”. Use this to toggle between the two views.
 
 ### Edit dataset
 
-Editing the dataset presents you with a page  two tabs: General and Form Builder.
+Editing the dataset presents you with a page two tabs: General and Form Builder.
 
 The General options are almost the same as when you created the dataset. You can to edit the name, description, and guidelines of a dataset. Note that changing the associated item set will result in a loss of data. You can choose whether or not to revert the review status. Note that you *cannot* import a form into an existing dataset.
 
@@ -79,6 +81,14 @@ An exported csv will have three columns in addition to the data created in the d
 * DataScribe item number: item number in the DataScribe dataset. Does not correspond to Omeka S item number.
 * DataScribe Record number: record number for that record in DataScribe. Record numbers are assigned across DataScribe as a whole, so an item may not have sequential record numbers.
 * DataScribe Record Position: order of records within an item. If the insert before/after option has been used when editing or creating a record, the position number sequence may not match the record number sequence. For example, the records with positions 1, 2, 3, 4 could have record numbers 1, 3, 2, 4.
+
+### Export form
+
+This action is available from the drawer in the Dataset view, near the download dataset option. You can export the form from the dataset to import when [creating new datasets](#adding-datasets). *Note* that you cannot import a form to an existing dataset - only new datasets.
+
+When you click on the link, your browser will prompt you to select where to save the form. The form will be called "form_export" by default - you can change this in the download and save dialog. Forms are exported in json format.
+
+> [[/images/dsDataset_exportForm.png|Right hand sidebar of a dataset with blue circle around the "Export form" option]]
 
 ## Dataset forms
 
