@@ -1,6 +1,6 @@
 Before you create a project, your content will need to exist in Omeka S as items. DataScribe works with the items and items sets in your Omeka S install. You will build datasets using item sets, and these datasets will be made up of items.
 
-## Creating Omeka S resources
+# Creating Omeka S resources
 
 ## Item sets
 
@@ -14,7 +14,7 @@ You will also want to plan how you are defining items records in your dataset. F
 
 Think about what information you are going to need in the resulting dataset, and try working backwards.
 
-### Supported filetypes
+## Supported filetypes
 
 The DataScribe transcription interface currently supports:
 
@@ -24,4 +24,4 @@ The DataScribe transcription interface currently supports:
 - 'image/png'
 - 'image/svg+xml'
 
-If you have tiff or pdf images, you will need to convert them to one of the above formats. 
+If you have tiff or pdf images, you will need to convert them to one of the above formats.

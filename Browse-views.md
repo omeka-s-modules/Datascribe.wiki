@@ -159,8 +159,8 @@ Click on Advanced Search takes you to a new page with a form where you can searc
 * Locked status: dropdown menu, select locked or unlocked.
 * Transcriber notes status: dropdown menu, select has notes or has no notes.
 * Reviewer notes stats: dropdown menu, select has notes or has no notes.
-* Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for items in this dataset.
-* Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for items in this dataset.
+* Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for records in this item.
+* Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for records in this item..
 
 
 ## Moving between items and records
