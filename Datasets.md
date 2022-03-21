@@ -72,7 +72,7 @@ Export this dataset to a CSV file. Note that the file will only include records 
 
 Exported files are stored in the Omeka install. They are made available in the Dataset metadata drawer, at the bottom of the page, under the heading “Export file.”
 
-> [[/images/dsDataset_Export1.png|Dataset information drawer scrolled to the bottom to show the Export File link. A red arrow points to the link.]]
+> [[/images/dsDataset_exportDataset.png|Dataset information drawer scrolled to the bottom to show the Export file options, with a blue circle around the Export file]]
 
 You will need to download the file in order to open it or save it locally; the link functions as a direct link to the file, and will either download or open when you click on it depending on your browser settings.
 
