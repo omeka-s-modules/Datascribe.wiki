@@ -14,8 +14,11 @@ This will take you to the form to build a new dataset. There are fields for:
 
 * Name (required): a name for the dataset
 * Description: A description of the dataset. This will display in the dataset metadata when viewing the project.
-* Guidelines: Instructions and useful information for transcribers of this dataset. 
+* Guidelines: Instructions and useful information for transcribers of this dataset.
 * Item Set (required): Select from a dropdown of item sets in the Omeka S install.
+* Revert review status: checkbox. Check this to automatically revert an approved item's review status to "not reviewed" when a record belonging to the item is added or modified. The default behavior is to retain the approved review status.
+    * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export. 
+* Import form: import a DataScribe dataset form (json). This option is *only available* when adding a new dataset.
 
 Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
 
@@ -43,7 +46,7 @@ Depending on what your current browse view is, this will either display as “Br
 
 Editing the dataset presents you with a page  two tabs: General and Form Builder.
 
-The General options are the same as when you created the dataset, allowing you to edit the name, description, guidelines, and select which item set to use.
+The General options are almost the same as when you created the dataset. You can to edit the name, description, and guidelines of a dataset. Note that changing the associated item set will result in a loss of data. You can choose whether or not to revert the review status. Note that you *cannot* import a form into an existing dataset.
 
 The Form Builder tab allows you to [add or edit the form for your dataset](Dataset-forms)
 
