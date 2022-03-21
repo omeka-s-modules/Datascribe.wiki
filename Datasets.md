@@ -48,7 +48,7 @@ Editing the dataset presents you with a page  two tabs: General and Form Builder
 
 The General options are almost the same as when you created the dataset. You can to edit the name, description, and guidelines of a dataset. Note that changing the associated item set will result in a loss of data. You can choose whether or not to revert the review status. Note that you *cannot* import a form into an existing dataset.
 
-The Form Builder tab allows you to [add or edit the form for your dataset](Dataset-forms)
+The Form Builder tab allows you to [add or edit the form for your dataset](#dataset-forms)
 
 ### Sync dataset
 
