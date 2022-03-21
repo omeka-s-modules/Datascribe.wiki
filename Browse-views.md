@@ -21,6 +21,8 @@ Clicking on the expand button (ellipses) to the right of the item title will ope
 
 If your dataset has a large number of items, there may be multiple pages to the item browse. Note that the number of items per page is controlled in the Global Omeka S admin settings. To page through your Items, use the forward and back arrows next to the page indication on the left above the table of items.
 
+### Sort and filter
+
 You can sort and filter the items displayed using the dropdowns above the table, on the right.. Admin and reviewer users will see all of these options, while transcriber users will only see a few.
 
 Every sort option gives you the choice between ascending and descending. You can choose from:
@@ -31,7 +33,9 @@ Every sort option gives you the choice between ascending and descending. You can
 * Reviewed
 * Title
 
-You can filter items by review status, review needs, and your interactions with the items. The filter dropdown offers 16 options.
+The filter dropdown is organized into categories 
+
+
 
 ### Advanced Search
 
@@ -100,6 +104,8 @@ Clicking on the expand button (ellipses) opens a drawer on the right side of the
 
 ### Sort and filter
 
+Using the dropdown above the table, 
+
 ### Batch record actions
 
 Batch actions are available from a dropdown in the table header. They are:
@@ -144,7 +150,7 @@ On the right side of the window is a drawer with a series of actions:
 
 **You can perform an advanced search of records in each item .**
 
-![Advanced search form with options as described below, no inputs](images/dsItem_AdvSearch.png)
+![Advanced search form with options as described below, no inputs](images/dsBrowse_recordAdvSearch.png)
 
 Click on Advanced Search takes you to a new page with a form where you can search by one, a few, or all of the following options:
 
