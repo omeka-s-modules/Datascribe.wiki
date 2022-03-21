@@ -36,7 +36,7 @@ To view a dataset, go to the project of which it is a part. The project has a ta
 
 ## Dataset actions
 
-Dataset actions are available from the dataset page. The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
+Dataset actions are available from the dataset page (the same page where you see the items in the dataset). The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
 
 ### Browse toggle
 

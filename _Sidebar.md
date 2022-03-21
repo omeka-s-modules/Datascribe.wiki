@@ -5,6 +5,7 @@ DataScribe Documentation
 * [Dashboard](https://github.com/chnm/Datascribe-module/wiki/Dashboard)
 * [Add project](https://github.com/chnm/Datascribe-module/wiki/Add-a-new-project)
 * [Managing Datasets](https://github.com/chnm/Datascribe-module/wiki/Datasets)
+* [Browse Items and Records](https://github.com/chnm/Datascribe-module/wiki/Browse-views)
 * Transcribing
   * [How to transcribe](https://github.com/chnm/Datascribe-module/wiki/Transcribing-data)
   * [Reviewing transcriptions](https://github.com/chnm/Datascribe-module/wiki/Reviewing-transcriptions)
