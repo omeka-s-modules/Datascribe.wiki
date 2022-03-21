@@ -140,6 +140,29 @@ On the right side of the window is a drawer with a series of actions:
 * Transcriber notes: a place where transcribers can add notes on the item for the reviewers
 * Reviewer notes: a place where reviewers can add notes on the items, for transcribers or other reviewers.
 
+### Record Advanced search
+
+**You can perform an advanced search of records in each item .**
+
+![Advanced search form with options as described below, no inputs](images/dsItem_AdvSearch.png)
+
+Click on Advanced Search takes you to a new page with a form where you can search by one, a few, or all of the following options:
+
+* Status: select from a dropdown of
+  * New
+  * In Progress
+  * Needs Review
+  * Not Approved
+  * Approved
+* Submitted Status: dropdown menu, select submitted or not submitted
+* Reviewed Status: dropdown menu, select reviewed or not reviewed.
+* Locked status: dropdown menu, select locked or unlocked.
+* Transcriber notes status: dropdown menu, select has notes or has no notes.
+* Reviewer notes stats: dropdown menu, select has notes or has no notes.
+* Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for items in this dataset.
+* Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for items in this dataset.
+
+
 ## Moving between items and records
 
 To toggle between browsing the items or individual records, use the “Browse (items/records)” option under dataset actions in the upper right corner of the window.
