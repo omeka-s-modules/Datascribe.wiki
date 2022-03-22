@@ -1,6 +1,6 @@
 # Managing datasets
 
-Once you have created a project, you can begin adding datasets to the project. A project can have many datasets or only one. 
+Once you have created a project, you can begin adding datasets to the project. A project can have many datasets or only one.
 
 Each dataset should have the same data model. Each dataset has its own form; in order to use a different form you must create an additional dataset. Information is exported from DataScribe by dataset.
 
@@ -34,6 +34,8 @@ Once you have synced the dataset, you may need to reload the page in order to se
 
 To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset.
 
+> [[/images/dsDataset_browse.png|Dataset browse for the project "account books" with only one dataset present]]
+
 ## Dataset actions
 
 Dataset actions are available from the dataset page (the same page where you see the items in the dataset). The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
@@ -65,6 +67,8 @@ Syncing does not send any information from DataScribe to Omeka S.
 Running a validation checks the inputs in all existing records against any settings you have in the form builder. For example, it will check  whether required fields are filled, whether numbers match the required format, and whether data in a field matches any regular expressions you have implemented.
 
 Once you have run the validation, records with invalid values will be marked with a red alert, or exclamation point, on their browse rows. You will be able to filter by items and records “with values marked as invalid” in order to find them more quickly.
+
+> [[/images/dsDataset_invalidFlag.png|close up of one record flagged as invalid. The flag is a red circle with a white exclamation point inside.]]
 
 You should validate periodically, after fields are added to the form, after field validation rules change, and before exporting the dataset.
 
