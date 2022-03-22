@@ -17,12 +17,12 @@ This will take you to the form to build a new dataset. There are fields for:
 * Guidelines: Instructions and useful information for transcribers of this dataset.
 * Item Set (required): Select from a dropdown of item sets in the Omeka S install.
 * Revert review status: checkbox. Check this to automatically revert an approved item's review status to "not reviewed" when a record belonging to the item is added or modified. The default behavior is to retain the approved review status.
-    * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export. 
+  * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export. 
 * Import form: import a DataScribe dataset form (json). This option is *only available* when adding a new dataset.
 
-Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
-
 > [[/images/dsDataset_addNew.png|An empty form for a new dataset with fields as described.]]
+
+Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
 
 Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.”
 
@@ -54,13 +54,15 @@ The Form Builder tab allows you to add or edit the form for your dataset
 
 ### Sync dataset
 
-Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set. Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items.
+Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set.
+
+Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items.
 
 Syncing does not send any information from DataScribe to Omeka S.
 
 ### Validate dataset
 
-Running the validation checks input in the records against settings you have in the form builder. For example, checking whether required fields are filled, whether numbers match the required format, and against any regular expressions you may have implemented.
+Running a validation checks the inputs in all existing records against any settings you have in the form builder. For example, it will check  whether required fields are filled, whether numbers match the required format, and whether data in a field matches any regular expressions you have implemented.
 
 Once you have run the validation, records with invalid values will be marked with a red alert, or exclamation point, on their browse rows. You will be able to filter by items and records “with values marked as invalid” in order to find them more quickly.
 
