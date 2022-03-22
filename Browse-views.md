@@ -33,9 +33,31 @@ Every sort option gives you the choice between ascending and descending. You can
 * Reviewed
 * Title
 
-The filter dropdown is organized into categories 
+The filter dropdown is organized into sections
 
+* Items that need review
+  * All items that need review
+  * All items that need initial review
+  * All items that need re-review
+  * Items with values marked as invalid
+* Items I reviewed
+  * Items I reviewed that need re-review
+  * Items I reviewed that are not approved
+  * Items I reviewed that are approved
+* My items (locked to me)
+  * My new items
+  * My in progress items
+  * My items that need review
+  * My items that are not approved
+  * My items that are approved
+* All items
+  * All prioritized items
+  * All unlocked and new items
+  * All unlocked and in progress items
+  * All items that are not approved
+  * All items that are approved
 
+> [[/images/dsBrowse_itemFilter.png|Filter dropdown with options as described]]
 
 ### Advanced Search
 
@@ -123,7 +145,9 @@ Click the "sort" button once you have made your selection.
 
 You can filter records using the dropdown on the right, just under advanced search. Filter options are:
 
-* 
+* Records that need review
+* Records that need work
+* Records with values marked as invalid
 
 ### Batch record actions
 
