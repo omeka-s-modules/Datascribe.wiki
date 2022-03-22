@@ -94,6 +94,8 @@ The Records browse view shows you every record for all of the items in the datas
 
 The records display in a table similar to that in the individual item view. Most of the columns are determined by the form for this dataset. You can navigate horizontally in the table using the right and left arrows in the header of the table.
 
+> [[/images/dsRecord_browse.png|Record browse view showing the pagination buttons, sort and filter dropdowns, and the first record ]]
+
 Every row in the record table will include, in addition to columns for the form data:
 
 * A checkbox;
@@ -104,7 +106,24 @@ Clicking on the expand button (ellipses) opens a drawer on the right side of the
 
 ### Sort and filter
 
-Using the dropdown above the table, 
+You can use the dropdown menus above the table to sort and filter the records. 
+
+The sort options are on the left just above the table. There are two dropdowns for the sort:
+
+* Use the first dropdown menu to select the property by which to sort records:
+  * Position (record order)
+  * Record number (distinct from Omeka S id)
+  * Record created date
+  * Each of the fields in the dataset's form
+* Use the second dropdown to set the sort as ascending or descending. Non-numeric fields will be sorted alphabetically.
+
+Click the "sort" button once you have made your selection.
+
+> [[/images/dsBrowse_recordsSort.png|Sort dropdowns open for the Account Books dataset, with the standard fields as well as options for page number, date, transaction with, and more.]]
+
+You can filter records using the dropdown on the right, just under advanced search. Filter options are:
+
+* 
 
 ### Batch record actions
 
@@ -117,9 +136,12 @@ Batch actions are available from a dropdown in the table header. They are:
 
 Select one from the dropdown and click “go”
 
+> [[/images/dsBrowse_recordBatchEdit.png|Batch edit actions for two records, showing the general edit options and field-specific options for the field "Page number"]]
+
 Edit actions take you to a new page with a series of fields in the main work area. A drawer on the right shows you which records you are editing. Edit options are as follows:
-Needs review action: select from No Change, Needs review, does not need review.
-Needs work action: select from No change, mark as needs work, mark as does not need work.
+
+* Needs review action: select from No Change, Needs review, does not need review.
+* Needs work action: select from No change, mark as needs work, mark as does not need work.
 
 There are a series of actions for each field in the form, with a heading for the field title. Below the field title, you have the options:
 
