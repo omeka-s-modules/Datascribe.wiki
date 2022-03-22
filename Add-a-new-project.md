@@ -10,9 +10,11 @@ This will take you to a new page with two tabs: Configuration and Users.
 
 Under **Configuration** enter the Name of the DataScribe project (required) and a short description (optional). 
 
-On the **Users** tab you can select from existing users from the installation; add them to the project by clicking on them in the drawer on the right side of the window. Once you have added a user, they will appear in a table in the main work area for the tab. You can use the dropdown menu in their row to assign them a user role, either transcriber or reviewer (see below for more information on user roles). 
+On the **Users** tab you can select from existing users from the installation; add them to the project by clicking on them in the drawer on the right side of the window. Once you have added a user, they will appear in a table in the main work area for the tab. You can use the dropdown menu in their row to assign them a user role, either transcriber or reviewer (see below for more information on user roles).
 
-To create the project, click Add in the upper right-hand corner of the window. 
+In the upper right-hand corner of the window is an eye icon which you can use to toggle the visibility of your project. If it is public (eye), then any logged-in user of the Omeka instance will be able to see your project. If it is private (eye with a slash through it), your project will only be visible to the users you have added and to [Global Administrator and Supervisor-level users](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) of the Omeka installation.
+
+To create the project, click Add in the upper right-hand corner of the window.
 
 ## User roles
 
