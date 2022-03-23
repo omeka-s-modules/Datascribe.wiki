@@ -12,7 +12,9 @@ The main objective of reviewing an item is to *approve* items which are ready fo
 
 Note: reviewers can and should check individual records, but approval and review happens at the item level.
 
-To identify items which need review, you can skim the “Review status” column in the table of items. You can also use the filters for the table to look for “all items that need review,” in addition to the more fine-grained “all items that need re-review” or “all items that need initial review.”
+To identify items which need review, you can skim the “Review status” column in the table of items. You can also use the filters for the table to look for the items needing review, using the options under that heading to narrow by items which need initial review, re-review, or those which have an invalid field.
+
+> [[/images/dsReview_filter.png|close up of the Items needing review filter dropdown]]
 
 When reviewing an item, reviewers can go into the individual records and take the same actions they would when editing a record normally.
 
@@ -53,4 +55,4 @@ The rest of the drawer holds item actions, which are as follows:
 
 ### Flagging records during review
 
-Note that a reviewer can at any point go into a record and take the actions outlined in the adding/transcribing records options, such as flagging a record as “needs work”
+Note that a reviewer can at any point go into a record and take [any normal edit action](https://github.com/chnm/Datascribe-module/wiki/Transcribing-data), such as flagging a record as “needs work”
