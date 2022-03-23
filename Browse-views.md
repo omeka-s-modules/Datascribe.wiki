@@ -4,7 +4,7 @@ In both browse views, there is a drawer on the right with all of the metadata fo
 
 ## Items browse
 
-The items browse shows all of the items in the dataset as a table. Above the table are actions which you can take the filter and sort the table, navigate through items, take bulk actions,  and perform an advanced search.
+The items browse shows all of the items in the dataset as a table. The wayfinding for this page is "Dashboard > Projects > Datasets > Items".  Above the table are actions which you can take the filter and sort the table, navigate through items, take bulk actions,  and perform an advanced search.
 
 The table of items has the following columns:
 
@@ -16,6 +16,8 @@ The table of items has the following columns:
 * date last submitted;
 * date last reviewed; and
 * the item's review status.
+
+> [[/images/dsItems_browse.png|Item browse for the Account book dataset]]
 
 Clicking on the expand button (ellipses) to the right of the item title will open a drawer on the right with the item metadata, including whether the item has any records and whether it is locked to a particular user.
 
@@ -112,7 +114,7 @@ Once you click go, you will be taken to a new page. In the main area are the bat
 
 ## Record browse
 
-The Records browse view shows you every record for all of the items in the dataset.
+The Records browse view shows you every record for all of the items in the dataset.  The wayfinding for this page is "Dashboard > Projects > Datasets > Records".
 
 The records display in a table similar to that in the individual item view. Most of the columns are determined by the form for this dataset. You can navigate horizontally in the table using the right and left arrows in the header of the table.
 
