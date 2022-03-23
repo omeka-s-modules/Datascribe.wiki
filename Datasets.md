@@ -30,15 +30,30 @@ To sync the dataset, either click the phrase “sync this dataset” or use the 
 
 Once you have synced the dataset, you may need to reload the page in order to see the items. 
 
-## View dataset
+## Browse datasets
 
-To view a dataset, go to the project of which it is a part. The project has a table of all datasets, the dataset’s title, creator, and date created. Clicking on the ellipses (three dots) in a dataset’s row will show you the metadata for that dataset. Clicking its title takes you to the items in the dataset.
+You can see all the datasets which are part of a project in two places: on the DataScribe dashboard (if you are a user on that project) and in the project's browse dataset and project metadata view.
+
+On the dashboard, projects which show up in the "My projects" section will include areas for each dataset in the project. Within each dataset are links to interact with specific kinds of records and items.
+
+You can access the browse dataset and project metadata view by clicking on the project's title from the dashboard. This will take you to a page with the project metadata in a side drawer on the right and a table of all datasets. The wayfinding in the top of the page should read "Dashboard > Projects > Datasets".
+
+The dataset table lists:
+
+* the dataset’s title
+* The creator of the dataset (Omeka user)
+* Date the dataset was created.
+
+Clicking on the ellipses (three dots) in a dataset’s row will change the side drawer to display the metadata for this dataset. Click the pencil icon to edit the dataset. Click the dataset's title to take you to its browse items and records page.
 
 > [[/images/dsDataset_browse.png|Dataset browse for the project "account books" with only one dataset present]]
 
+You can toggle the side drawer open or closed by clicking on the triangle icon.
+
 ## Dataset actions
 
-Dataset actions are available from the dataset page (the same page where you see the items in the dataset). The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
+Dataset actions are available from the dataset's browse items and browse records page. The wayfinding in the top of the page should read "Dashboard > Projects > Datasets > Items" or "Dashboard > Projects > Datasets > Records"
+The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
 
 > [[/images/dsDataset_actions.png|the top half of a Dataset view, with the dropdown menu of dataset actions open.]]
 
