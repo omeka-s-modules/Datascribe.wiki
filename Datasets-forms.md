@@ -73,7 +73,6 @@ In the example below, the field name is simply "Date". The yellow asterisk next 
 
 > [[/images/dsForm_dateExample.png|Date field block in a transcription form, as described.]]
 
----
 
 ### DateTime
 
@@ -103,8 +102,6 @@ In the example below, the field name is "Start time" and the description explain
 
 > [[/images/dsForm_dateTimeExample.png|Date-time block in a transcription form, as described]]
 
----
-
 ### Number
 
 This field only allows numeric data - users must enter numerals (1,2,3) not typed descriptions of numbers.
@@ -130,8 +127,6 @@ Options are:
 The image below shows a number input on the transcription form. The field name is "Pounds" and the description is "first of three columns on right". The number field will only allow entry of numerals ("1") not numbers written as words ("one"). Clicking on the up or down arrows on the right of the number field will step up or down in the interval defined in the settings for this block.
 
 > [[/images/dsForm_numberExample.png|Image as described]]
-
----
 
 ### Radio
 
@@ -187,8 +182,6 @@ Select and Radio have similar functions; the select dropdown will not allow tran
 
 If you are using [Custom Vocab](https://omeka.org/s/modules/CustomVocab/) for you Omeka items, you can manually duplicate the options into a select dropdown for DataScribe. Copy and paste the the [list from the Custom Vocab configuration](https://omeka.org/s/docs/user-manual/modules/customvocab/#create-a-custom-vocab) into the options textarea for the select field.
 
----
-
 ### Text
 
 Create a field for a single line of text.
@@ -214,8 +207,6 @@ Options are:
 This image shows that the text field has a single-line entry area. The description, input label, and placeholder have all been populated with text reflecting their purposes.
 
 > [[/images/dsForm_textExample.png|A text field on the transcription view. The field name is "Text", with a subheading reading "description of this field's purpose". Below that is a text entry field with placeholder text in light gray italics and a label of "Input label". ]]
-
----
 
 ### Textarea
 
@@ -296,6 +287,6 @@ In the image below, the A arrow points to the drag and drop icon and the B arrow
 
 > [[/images/dsForm_fieldMove.png|Three fields in the form builder. The A and B arrows are in red.]]
 
-### Long forms
+## Long forms
 
 If your form will have more than 75 fields, you will need to increase the default setting for `max_input_vars` of the PHP on your server. You may need to ask a systems administrator to do this for you. If you are using Reclaim or other hosting companies which use CPanel, you may be able to do this yourself by [following these instructions](https://community.reclaimhosting.com/t/working-with-the-multiphp-ini-editor/3259).

@@ -1,3 +1,7 @@
+Projects are made up of a dataset or group of datasets. DataScribe can support multiple projects in a single Omeka S installation, allowing for different users to create and manage different transcription efforts.
+
+## Add a new project
+
 To create a new project, go to the DataScribe tab on the left-hand navigation of your Omeka S installation, under the heading modules. This will take you to the DataScribe dashboard. 
 
 **Note** you must be a [supervisor or global administrator](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) on the Omeka S installation in order to create a new DataScribe project.
@@ -27,8 +31,18 @@ These roles do not correspond to Omeka S [user roles](https://omeka.org/s/docs/u
 
 If you are creating Omeka S user accounts for people who will *only* be transcribing in DataScribe, and not working with Omeka S, we recommend assigning them the Researcher level role in Omeka S. They will still be able to interact with  DataScribe once added to a project.
 
+## Browse projects
+
+The browse projects page is located at `admin/datascribe/project` in your Omeka S installation and can be accessed by clicking the word "Projects" in any page wayfinding (for example, "Dashboard > Projects > Dataset").
+
+The page has a table of all projects in DataScribe. There are columns for the project's title, creator (Omeka username), and date created. Click the ellipses (three dots) icon to open a drawer on the right side of the browser window with the project's metadata. Click the pencil icon to edit the project. 
+
+> [[/images/dsProject_browse.png|Browse table with two projects, side drawer open to display metadata about one of the projects]]
+
+Above the table of projects are pagination and sort buttons, and a total project count. Use the right and left arrows to move through the pages in order. You can sort the projects in ascending or descending order by date created or project name.
+
 ## Editing a project
 
-You can add users and change the name or description of a project at any time using the "Edit project" button in the upper right corner when in the browse datasets view.
+You can add users and change the name or description of a project at any time using the "Edit project" button in the upper right corner when in the browse datasets view, or using the pencil icon from the browse projects view.
 
 > [[/images/dsProject_edit.png|Header area of the project metadata and dataset browse view. A red arrow points to the Edit project button.]]
