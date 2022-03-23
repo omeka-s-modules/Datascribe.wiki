@@ -26,3 +26,9 @@ There are two user roles in DataScribe:
 These roles do not correspond to Omeka S [user roles](https://omeka.org/s/docs/user-manual/admin/users/), however each user much exist as an Omeka S user in order to be added to a DataScribe project. Note that Omeka S [Global Admins](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) have access to all projects even without a user role for that specific project.
 
 If you are creating Omeka S user accounts for people who will *only* be transcribing in DataScribe, and not working with Omeka S, we recommend assigning them the Researcher level role in Omeka S. They will still be able to interact with  DataScribe once added to a project.
+
+## Editing a project
+
+You can add users and change the name or description of a project at any time using the "Edit project" button in the upper right corner when in the browse datasets view.
+
+> [[/images/dsProject_edit.png|Header area of the project metadata and dataset browse view. A red arrow points to the Edit project button.]]
