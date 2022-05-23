@@ -1,6 +1,6 @@
 ## Dataset forms
 
-In order to transcribe items in a dataset, you must build a form for the dataset.
+In order to transcribe items in a dataset, you must build a form for the dataset. Forms provide the framework for the structured transcription in DataScribe. When building forms for your datasets, take some time to look at your historical sources and think about how you want to organize your forms. With some sources, it might be worth creating multiple forms to capture distinct subsets of data on the same page. 
 
 You may find it useful to have a reference image or outline of the data you're collecting when you build the form.
 
