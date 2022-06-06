@@ -10,7 +10,7 @@ The dashboard has two content areas: a series of tables under the heading "My Pr
 
 ### My projects
 
-The my projects area will display a table for each project which you have created or to which you have been [added as a reviewer or transcriber](Add-a-new-project#user-roles). The actions you see in this area will depend on your DataScribe project roles.
+The my projects area will display a table for each project which you have created or to which you have been [added as a reviewer or transcriber](Add-a-new-project#user-roles). The actions you see in this area will depend on your DataScribe project roles. There are three possible user roles for each project: owner, reviewer, or transcriber.
 
 The header area for each table displays the name of the project followed by your role in parentheses. For example, it might say "Structured Data Project (Owner/Reviewer)" or "Census records (Transcriber)"
 
