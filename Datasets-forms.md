@@ -6,7 +6,9 @@ You may find it useful to have a reference image or outline of the data you're c
 
 To create a form, use the action menu in the upper right corner to select “edit dataset,” which will take you to the Edit page. The edit page has two tabs, a general tab where you can edit the information you entered when adding the dataset. The second tab is where you build the form for the dataset.
 
-On the Form Builder tab, you will see a drawer on the right with options for building the form. At the top of the drawer is a “Save Progress” button. Use this at any time to save your progress without reloading the page. If you click the Save button in the upper right corner of the window (not in the drawer) your progress will be saved but you will be directed back to the dataset.
+On the Form Builder tab, you will see a drawer on the right with options for building the form. 
+
+Above the drawer are three buttons: "Cancel," "Delete," and "Save and...". The Cancel button will cancel all changes and return you to the dataset view. Delete will delete the dataset. "Save and" acts as a dropdown with two options  *Save and Return to dataset items* will save your changes and return you to the browse view of the [items](/browse-views.md) in your dataset; *Save and Continue editing dataset* will save your changes and reload the page, keeping you on the Form Builder tab. A green banner should appear near the top of the page with the message that the dataset has been edited.
 
 DataScribe has the following options on the form builder: Checkbox, Date, DateTime, Number, Radio, Select, Text, Textarea, and Time. Use the plus button to add a field of the desired kind to the form.
 
