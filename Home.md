@@ -1,10 +1,12 @@
-DataScribe is a module for Omeka S which allows users to transcribe structured data. Transcription happens on the admin side of the project; this is not meant for public-facing crowdsourced work.
+---
+Title: DataScribe User Manual
+---
 
 **DataScribe requires Omeka S version 3.0 or higher.**
 
 Install and activate the module [following the instructions for Omeka S modules](https://omeka.org/s/docs/user-manual/modules/#installing-modules). Once the module is installed and active, it will appear in the left-hand navigation of your Omeka S installation, under the modules heading:
 
-<img src="http://datascribetest.chnm.org/dataphotos/datascribe-nav-location.png" alt="Omeka S navigation with a red arrow pointing to the label 'DataScribe' under the Modules heading." height="584">
+> [[images/dsMain_find.png|Omeka S navigation with a red arrow pointing to the label 'DataScribe' under the Modules heading.]]
 
 ## About DataScribe
 
@@ -14,7 +16,7 @@ DataScribe is organized in the following way:
 
 The **Module** (DataScribe), which contains at least one Project.
 
-DataScribe **Project:** a dataset or group of datasets. Some DataScribe uses might have multiple projects, others might just have one. Each project has at least one dataset.
+DataScribe **Project:** a dataset or group of datasets. Some DataScribe uses might have multiple projects, others might just have one. Each project has at least one dataset. You access all DataScribe projects through the [dashboard](/Dashboard.md)
 
 **Dataset:** a group of historical documents with the same data framework (table structure, set of rows and columns, etc). A dataset might capture all of the information recorded on a historical document, or only part of the document.  DataSets are created using Item Sets in Omeka S. Datasets are made up of items.
 

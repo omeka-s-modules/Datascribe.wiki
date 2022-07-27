@@ -1,4 +1,6 @@
-## Dashboard
+---
+Title: Dashboard
+---
 
 When you navigate to the DataScribe tab under “Modules” in the Omeka S admin interface, the first thing you see will be your dashboard. This offers you quick links to browse existing projects, add a new project, and take action on your projects and work thus far.
 

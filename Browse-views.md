@@ -1,3 +1,7 @@
+---
+title: Browse views
+---
+
 To toggle between browsing the items or individual records, use the “Browse (items/records)” option under dataset actions in the upper right corner of the window.
 
 In both browse views, there is a drawer on the right with all of the metadata for the dataset. You can collapse or expand this drawer by clicking on the `<` or `>` button between the drawer and the main work area.
@@ -23,7 +27,7 @@ Clicking on the expand button (ellipses) to the right of the item title will ope
 
 If your dataset has a large number of items, there may be multiple pages to the item browse. Note that the number of items per page is controlled in the Global Omeka S admin settings. To page through your Items, use the forward and back arrows next to the page indication on the left above the table of items.
 
-### Sort and filter
+### Sort and filter items
 
 You can sort and filter the items displayed using the dropdowns above the table, on the right.. Admin and reviewer users will see all of these options, while transcriber users will only see a few.
 
@@ -67,7 +71,9 @@ Using the advanced search button, which is located between the pagination indica
 
 ![Advanced search form with options as described below, no inputs](images/dsItem_AdvSearch.png)
 
-Click on Advanced Search takes you to a new page with a form where you can search by one, a few, or all of the following options:
+Click on Advanced Search takes you to a new page with a search form. There are two sections to the form: one for searching DataScribe items based on the DataScribe properties and one for searching DataScribe items based on metadata in the related Omeka S item. All search queries will return results in *DataScribe* and not Omeka.
+
+**DataScribe item** search options
 
 * Status: select from a dropdown of
   * New
@@ -83,23 +89,23 @@ Click on Advanced Search takes you to a new page with a form where you can searc
 * Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for items in this dataset.
 * Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for items in this dataset.
 
-**Omeka item** the following fields will search the Omeka items associated with the DataScribe items in this dataset. The results page will be the *dataset items*. in DataScribe, not the Omeka items.
+**Omeka item** search options: the following fields will search the Omeka items associated with the DataScribe items in this dataset. The results page will be the *dataset items* in DataScribe, not the Omeka items.
 
 * Search full-text: runs a full-text search on all of the text for every item in the installation.
 * Search by value:  search for a term or phrase which you enter The first selector allows you to specify a property to search. The second selector allows you to set the relationship the property has with the value. Finally, there is a text field for you to enter the value you want the property to have.
 * Search by class: select a class by which to search from the dropdown menu
-* Search by template: select a resource template from the dropdown. Templates are arranged by owner, then alphabetically. 
+* Search by template: select a resource template from the dropdown. Templates are arranged by owner, then alphabetically.
 * Search by item set: select from a dropdown of item sets.
 
-If you use more than one option on the form, the search will only return those items which meet all the criteria. For example, if your search was for `locked status: unlocked` and `status: in progress`, your search would only return items which were unlocked *and* in progress.
+If you use more than one option on the form, the search will only return those items which meet all the criteria. For example, if your search was for `locked status: unlocked` and `status: in progress`, your search would only return items which that meet both criteria, that is, were both unlocked *and* in progress.
 
-### Batch actions
+### Batch item actions
 
 You can edit some or all items using the item checkboxes and the batch edit option just above the items table.
 
-To select specific items, click their checkboxes on (they will display with a check-mark filling the box). To select all the items _on a page_, click the checkbox in the header of the table. You can then use the dropdown at the top of the table to Edit Selected.
+To select specific items, click their checkboxes on (they will display with a check-mark filling the box). To select all the items *on a page*, click the checkbox in the header of the table. You can then use the dropdown at the top of the table to Edit Selected.
 
-Using the "Edit all" option will edit _all of the items in the dataset_, not just those on the current page.
+Using the "Edit all" option will edit *all of the items in the dataset*, not just those on the current page.
 
 Once you click go, you will be taken to a new page. In the main area are the batch edit options. On the right of the window is a display with the titles of the items you are editing as well as a count of the total number of items being edited.
 
@@ -126,11 +132,11 @@ Every row in the record table will include, in addition to columns for the form 
 * the Record number followed by an edit button (pencil) and expand button (ellipses);
 * the Item with which the record is associated.
 
-Clicking on the expand button (ellipses) opens a drawer on the right side of the window with DataScribe metadata about the item, including the date created and any processing information such as whether it has been flagged as “needs review”.
+Clicking on the expand button (ellipses) opens a drawer on the right side of the window with DataScribe metadata about the record, including the date created and any processing information such as whether it has been flagged as “needs review”.
 
-### Sort and filter
+### Sort and filter records
 
-You can use the dropdown menus above the table to sort and filter the records. 
+You can use the dropdown menus above the table to sort and filter the records.
 
 The sort options are on the left just above the table. There are two dropdowns for the sort:
 
@@ -153,7 +159,7 @@ You can filter records using the dropdown on the right, just under advanced sear
 
 ### Batch record actions
 
-Batch actions are available from a dropdown in the table header. They are:
+Batch actions are available from a dropdown in the table header. The options for editing records are:
 
 * Edit all
 * Edit selected (only available when at least one checkbox is selected)
@@ -174,7 +180,7 @@ There are a series of actions for each field in the form, with a heading for the
 * **Is missing action:** select from No change, Mark as missing, Mark as not missing.
 * **Is illegible action:** select from No change, Mark as illegible, Mark as not illegible.
 * **Edit values** is a checkbox. Anything you enter in the field below will not be applied unless you also check this box.
-* And a field in which to input a **new value** for the field in the records.
+* And a field in which to input a **new value** for the field in the records (this will be labeled with the field type form the form, for example Text or Number).
 
 For the delete actions, a drawer will open on the right side of the screen telling you the number of items which will be deleted. Nothing will be deleted unless you click the red Confirm Delete button. This action cannot be undone. To opt out of deleting the items, click the X in the upper right corner of the deletion drawer. To confirm delete, check the "Are you sure" checkbox and then click Confirm Delete
 
@@ -196,7 +202,7 @@ On the right side of the window is a drawer with a series of actions:
 
 ### Record Advanced search
 
-**You can perform an advanced search of records in each item .**
+You can perform an advanced search of records in each item.
 
 ![Advanced search form with options as described below, no inputs](images/dsBrowse_recordAdvSearch.png)
 
@@ -212,10 +218,9 @@ Click on Advanced Search takes you to a new page with a form where you can searc
 * Reviewed Status: dropdown menu, select reviewed or not reviewed.
 * Locked status: dropdown menu, select locked or unlocked.
 * Transcriber notes status: dropdown menu, select has notes or has no notes.
-* Reviewer notes stats: dropdown menu, select has notes or has no notes.
+* Reviewer notes status: dropdown menu, select has notes or has no notes.
 * Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for records in this item.
 * Search reviewer notes: enter words in this text field to run a keyword search on the reviewer notes fields for records in this item..
-
 
 ## Moving between items and records
 

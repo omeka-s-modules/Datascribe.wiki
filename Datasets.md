@@ -6,7 +6,7 @@ Each dataset should have the same data model. Each dataset has its own form; in 
 
 ## Adding Datasets
 
-To add a dataset, go to the Project view for your project, then select “Add new dataset” from the dropdown in the upper right corner of the browser window. 
+To add a dataset, go to the Project view for your project, then select “Add new dataset” from the dropdown in the upper right corner of the browser window.
 
 > [[/images/dsDataset_addButton.png|Close up of buttons to edit project and add dataset. A red arrow points to the add dataset button]]
 
@@ -17,7 +17,7 @@ This will take you to the form to build a new dataset. There are fields for:
 * Guidelines: Instructions and useful information for transcribers of this dataset.
 * Item Set (required): Select from a dropdown of item sets in the Omeka S install.
 * Revert review status: checkbox. Check this to automatically revert an approved item's review status to "not reviewed" when a record belonging to the item is added or modified. The default behavior is to retain the approved review status.
-  * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export. 
+  * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export.
 * Import form: import a DataScribe dataset form (json). This option is *only available* when adding a new dataset.
 
 > [[/images/dsDataset_addNew.png|An empty form for a new dataset with fields as described.]]
@@ -26,13 +26,13 @@ Using the eye icon in the upper right corner, you can set the dataset as private
 
 Once you have created the dataset, you will be taken to the dataset browse page. A message should appear in the main work area “No items found. Sync this dataset. If you have recently synced, the sync job likely has not finished.”
 
-To sync the dataset, either click the phrase “sync this dataset” or use the Actions menu in the upper right corner of the window and select the “Sync dataset” option. Syncing updates the dataset with the information from the items in the item set. For more on syncing once a dataset is populated, see below.
+To sync the dataset, either click the phrase “sync this dataset” or use the Actions menu in the upper right corner of the window and select the “Sync dataset” option. Syncing updates the dataset to match the items in the source Omeka S item set. The first sync will populate the dataset with items from the source item set. For more on syncing once a dataset is populated, see ["Sync dataset"](#sync-dataset) below.
 
-Once you have synced the dataset, you may need to reload the page in order to see the items. 
+Once you have synced the dataset, you will need to reload the page in order to see the items.
 
 ## Browse datasets
 
-You can see all the datasets which are part of a project in two places: on the DataScribe dashboard (if you are a user on that project) and in the project's browse dataset and project metadata view.
+You can see all the datasets which are part of a project in two places: on the DataScribe dashboard (if you are a user on that project) and in the project's browse dataset and project metadata view, found on the right side of the browser window.
 
 On the dashboard, projects which show up in the "My projects" section will include areas for each dataset in the project. Within each dataset are links to interact with specific kinds of records and items.
 
@@ -52,10 +52,15 @@ You can toggle the side drawer open or closed by clicking on the triangle icon.
 
 ## Dataset actions
 
-Dataset actions are available from the dataset's browse items and browse records page. The wayfinding in the top of the page should read "Dashboard > Projects > Datasets > Items" or "Dashboard > Projects > Datasets > Records"
-The Browse and Edit buttons are always visible; other options are available from the "more actions" dropdown.
+Dataset actions are available from the dataset's browse items and browse records page. The wayfinding in the top of the page should read "Dashboard > Projects > Datasets > Items" or "Dashboard > Projects > Datasets > Records".
 
-> [[/images/dsDataset_actions.png|the top half of a Dataset view, with the dropdown menu of dataset actions open.]]
+The "Browse records" and "Edit dataset" buttons are always visible; other options are available from the "More actions" dropdown.
+
+> [[/images/dsDataset_actions1.png|the top half of a Dataset view, with the dropdown menu of dataset actions open.]]
+
+The options to export the [dataset](#export-dataset) and the [dataset form](#export-form) can be found at the very bottom of the right-hand drawer.
+
+> [[/images/dsDataset_actions2.png|The bottom of a browse items page with red arrows pointing to the export form and download dataset links.]]
 
 ### Browse toggle
 
@@ -63,17 +68,17 @@ Depending on what your current browse view is, this will either display as “Br
 
 ### Edit dataset
 
-Editing the dataset presents you with a page two tabs: General and Form Builder.
+Editing the dataset presents you with a page two tabs: General and [Form Builder](/Datasets-forms.md).
 
 The General options are almost the same as when you created the dataset. You can to edit the name, description, and guidelines of a dataset. Note that changing the associated item set will result in a loss of data. You can choose whether or not to revert the review status. Note that you *cannot* import a form into an existing dataset.
 
-The Form Builder tab allows you to add or edit the form for your dataset
+The Form Builder tab allows you to edit the form for your dataset
 
 ### Sync dataset
 
 Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set.
 
-Be aware that any items which have been removed from the Omeka S item set _will be deleted_ from the DataScribe dataset, along with any records which have been created for those items.
+Be aware that any items which have been removed from the Omeka S item set *will be deleted* from the DataScribe dataset, along with any records which have been created for those items.
 
 Syncing does not send any information from DataScribe to Omeka S.
 
@@ -87,18 +92,19 @@ Once you have run the validation, records with invalid values will be marked wit
 
 You should validate periodically, after fields are added to the form, after field validation rules change, and before exporting the dataset.
 
-### Export dataset
+### Download dataset
 
-Export this dataset to a CSV file. Note that the file will only include records from approved items. Any invalid values will be given as “null” in the CSV. Running an export will overwrite any previous export file.
+Use this link to download the exported dataset as a csv file. Note that the file will only include records from approved items. Any invalid values will be given as “null” in the CSV. Running an export will overwrite any previous export file.
 
 Exported files are stored in the Omeka install. They are made available in the Dataset metadata drawer on the right hand side of the window. Once you have completed a successful export, the bottom option of the drawer with have the heading "Download dataset."
 
 > [[/images/dsDataset_exportDataset.png|Dataset information drawer scrolled to the bottom to show the download dataset options, with a blue circle around the download options]]
 
-You will need to download the file in order to open it or save it locally; the link functions as a direct link to the file, and will either download or open when you click on it depending on your browser settings.
+You will need to download the file in order to open it or save it locally; the link functions as a direct link to the file. You may need to right-click or control-click in order to be able to save the linked file to your computer - some browsers will simply open the link in-browser.
 
 An exported csv will have three columns in addition to the data created in the dataset form:
 
+* Omeka Item number: the item number for the Omeka item. This will allow you to connect exported DataScribe information with the items in your Omeka S installation.
 * DataScribe item number: item number in the DataScribe dataset. Does not correspond to Omeka S item number.
 * DataScribe Record number: record number for that record in DataScribe. Record numbers are assigned across DataScribe as a whole, so an item may not have sequential record numbers.
 * DataScribe Record Position: order of records within an item. If the insert before/after option has been used when editing or creating a record, the position number sequence may not match the record number sequence. For example, the records with positions 1, 2, 3, 4 could have record numbers 1, 3, 2, 4.

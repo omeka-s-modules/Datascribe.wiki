@@ -1,3 +1,7 @@
+---
+Title: Reviewing transcriptions
+---
+
 ## Why review
 
 Data must be reviewed and approved before it is exported from DataScribe.
@@ -33,7 +37,7 @@ The rest of the drawer holds item actions, which are as follows:
 * Lock to reviewer, followed by a list of all reviewers on the project
 * Lock to admin, followed by a list of all global admins for the Omeka S installation.
 
-**Submission status:** starts with a message indicating the most recent submit action, including which user took the action and the timestamp that they did so. There is a dropdown with the following options:
+**Submission status:** starts with a message indicating the most recent submit action, including which user took the action and the timestamp that they did so. There is a dropdown menu with the following options:
 
 * [No change]
 * Mark as not submitted
@@ -42,17 +46,17 @@ The rest of the drawer holds item actions, which are as follows:
 
 * [no change]
 * Mark as approved - use to indicate that the item’s records are approved and ready to be exported or otherwise used.
-* Mark as not approved - indicates that there are issues with the item or records. 
+* Mark as not approved - indicates that there are issues with the item or records.
 
 **Priority status:** starts with a message indicating the most recent priority action, including which user took the action and the timestamp that they did so. You can sort by priority when looking at all items. There is a dropdown with the following options:
 
 * [no change]
-* Either “Mark as prioritized” or “mark as not prioritized”, depending on the current status of the item. 
+* Either “Mark as prioritized” or “mark as not prioritized”, depending on the current status of the item.
 
 **Transcriber notes:** any notes from the transcriber will appear here.
 
-**Reviewer notes:** reviewers can leave notes for the transcriber here. 
+**Reviewer notes:** reviewers can leave notes for the transcriber here.
 
 ### Flagging records during review
 
-Note that a reviewer can at any point go into a record and take [any normal edit action](https://github.com/chnm/Datascribe-module/wiki/Transcribing-data), such as flagging a record as “needs work”
+Note that a reviewer can at any point go into a record and take [any normal edit action](https://github.com/chnm/Datascribe-module/wiki/Transcribing-data), such as flagging a record as “needs work.”

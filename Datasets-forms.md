@@ -1,14 +1,21 @@
-## Dataset forms
+---
+Title: Dataset forms
+---
 
-In order to transcribe items in a dataset, you must build a form for the dataset. Forms provide the framework for the structured transcription in DataScribe. When building forms for your datasets, take some time to look at your historical sources and think about how you want to organize your forms. With some sources, it might be worth creating multiple forms to capture distinct subsets of data on the same page. 
+In order to transcribe items in a dataset, you must build a form for the dataset. Forms provide the framework for the structured transcription in DataScribe. When building forms for your datasets, take some time to look at your historical sources and think about how you want to organize your forms. With some sources, it might be worth creating multiple forms to capture distinct subsets of data on the same page.
 
 You may find it useful to have a reference image or outline of the data you're collecting when you build the form.
 
 To create a form, use the action menu in the upper right corner to select “edit dataset,” which will take you to the Edit page. The edit page has two tabs, a general tab where you can edit the information you entered when adding the dataset. The second tab is where you build the form for the dataset.
 
-On the Form Builder tab, you will see a drawer on the right with options for building the form. 
+On the Form Builder tab, you will see a drawer on the right with options for building the form.
 
-Above the drawer are three buttons: "Cancel," "Delete," and "Save and...". The Cancel button will cancel all changes and return you to the dataset view. Delete will delete the dataset. "Save and" acts as a dropdown with two options  *Save and Return to dataset items* will save your changes and return you to the browse view of the [items](/browse-views.md) in your dataset; *Save and Continue editing dataset* will save your changes and reload the page, keeping you on the Form Builder tab. A green banner should appear near the top of the page with the message that the dataset has been edited.
+Above the drawer are three buttons: "Cancel," "Delete," and "Save and...". The Cancel button will cancel all changes and return you to the dataset view. Delete will delete the dataset. "Save and" acts as a dropdown with two options:
+
+* *Save and Return to dataset items* will save your changes and return you to the browse view of the [items](/browse-views.md) in your dataset;
+* *Save and Continue editing dataset* will save your changes and reload the page, keeping you on the Form Builder tab.
+
+When you use a "Save and..." option, the page should reload with a green banner near the top of the page with the message that the dataset has been edited.
 
 DataScribe has the following options on the form builder: Checkbox, Date, DateTime, Number, Radio, Select, Text, Textarea, and Time. Use the plus button to add a field of the desired kind to the form.
 
@@ -65,7 +72,7 @@ Options are:
 * Maximum year: Set the latest year which a transcriber can select. Enter a four digit year (YYYY).
   * If left blank, this will default to the present year, regardless of the minimum year.
 * Default year: set a default year for entry.
-  * The year selection is a dropdown, so if you have a very
+  * The year selection is a dropdown, so if you have a very long span of years, consider setting a default in the middle of the range.
 * Default month (optional): select from a dropdown of months.
 * Default day (optional): select from a dropdown of days.
 
@@ -74,7 +81,6 @@ Options are:
 In the example below, the field name is simply "Date". The yellow asterisk next to the field name indicates that this is the primary field for this form. The year and month dropdowns have already been selected to 1800 and August. Note that the month dropdown uses the full written name of the month - "August" - rather than a short form like "08" or "Aug". The number selection option is open, showing the dates in order starting with 01.
 
 > [[/images/dsForm_dateExample.png|Date field block in a transcription form, as described.]]
-
 
 ### DateTime
 
@@ -172,9 +178,11 @@ Options are:
   * Each option must be on a new line in the text area.
 * Default value: must match one of the above options.
 
+In this example, the field name is Transaction type and the yellow asterisk next to the name indicates that it is a required field. The description is "Dr or Contra (cr)." There are two lines in the options field: Debit (dr) and Contra (cr).
+
 > [[/images/dsForm_select.png|Select block on a form  building page with no input in any of the fields]]
 
-In this example, the field name is Transaction type and the yellow asterisk next to the name indicates that it is a required field. The description is "Debit (dr) or Credit." The select label has not been changed, so the menu is just called "select". The dropdown menu is open and shows the default option "No selection" along with options to select Debit or Credit.
+ This image shows the appearance of the select in a transcription form. The select label has not been changed, so the menu is just called "select". The dropdown menu is open and shows the default option "No selection" along with options to select Debit (dr) or Contra (cr).
 
 > [[/images/dsForm_selectExample.png|Image as described]]
 
@@ -212,8 +220,7 @@ This image shows that the text field has a single-line entry area. The descripti
 
 ### Textarea
 
-Create a field with s
-pace for multiple lines of text.
+Create a field with space for multiple lines of text.
 
 Options are:
 
@@ -232,9 +239,9 @@ Options are:
 
 > [[/images/dsForm_textarea.png|An empty textarea block on the form builder page]]
 
-This image shows a textarea field with the default height of three rows. The placeholder, label, and descriptions have been populated with text which reflects their purpose.
+This image shows a textarea field with the default height of three rows. The description text is "description of this field's purpose" and the placeholder text is "This is some placeholder text".
 
-> [[/images/dsForm_textareaExample.png|Textarea block on the transcription page. The text entry area has gray italics reading "placeholder text" in the upper left corner.]]
+> [[/images/dsForm_textareaExample.png|Textarea block on the transcription page. The text entry area has gray italics reading "this is some placeholder text".]]
 
 ### Time
 
@@ -281,7 +288,7 @@ If a field is collapsed - showing up only as a gray bar - click the arrow on the
 
 Once you have multiple field blocks in a form, you can change the order of the fields in two ways:
 
-**Drag and drop** the fields by clicking on the triple-bar icon on the far left of the field block, then dragging the block to the location you want it to appear.
+**Drag and drop** the fields by clicking and holding on the triple-bar icon on the far left of the field block, then dragging the block to the location you want it to appear.
 
 Click the **up and down arrows** on each field in order to move it exactly one spot higher or lower in the field order. It will move above or below the field immediately adjacent.
 

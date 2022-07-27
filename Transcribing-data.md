@@ -1,10 +1,14 @@
+---
+Title: Transcribing
+---
+
 Transcribing in DataScribe happens at the record level. Each record will become a row in the csv export of the dataset.
 
 Depending on the original data, an item might have one record or many records. In either cases, you must add at least one record in order to transcribe data.
 
 ## Working with records
 
-You access records through the items to which they are attached. There are two ways to get to the items in a dataset from the DataScribe dashboard. From the *My Projects* section of the dashboard, use the appropriate link to move to unlocked items or your items. You can also click on the name of a project from the All Projects or My Projects section, and then select the [[dataset|Datasets]] you want to transcribe. 
+You access records through the items to which they are attached. There are two ways to get to the items in a dataset from the DataScribe dashboard. From the *My Projects* section of the dashboard, use the appropriate link to move to unlocked items or your items. You can also click on the name of a project from the All Projects or My Projects section, and then select the [[dataset|Datasets]] you want to transcribe.
 
 Once you are viewing the Items (the breadcrumb in the header should read Dashboard > Projects > Datasets > Items), click on the title of the item to which you want to add records. This should take you to a page for that item's records - the *record browse* for that item.
 
@@ -40,7 +44,7 @@ Transcriber view before an item is locked:
 
 ### Adding or editing a record
 
-Reviewers and Omeka S Superusers can add a record simply by clicking the "add a record" button in the upper right corner of the browser window. 
+Reviewers and Omeka S Superusers can add a record simply by clicking the "add a record" button in the upper right corner of the browser window.
 
 To add a record as a transcriber, you must first lock the item to you:
 
@@ -54,7 +58,7 @@ Once an item is locked to a transcriber, they are able to use the lock and submi
 
 The transcription view in DataScribe includes the central work area (with the media and transcription form) and a record actions drawer on the right.
 
-By default, the central work area loads with the media to the right of the transcription form.
+By default, the central work area loads with the image to be transcribed to the left of the transcription form.
 
 > [[/images/dsTrsc_basicView.png|Transcription view of DataScribe, record actions drawer open.]]
 
@@ -83,7 +87,7 @@ The **Guidelines** button opens the guidelines for transcribing the dataset; the
 
 ### Media viewer controls
 
-If the item has more than one piece of media, there will be **pagination** tools above the media display area. 
+If the item has more than one piece of media, there will be **pagination** tools above the media display area.
 
 You can either use the page dropdown to select which page you want (labeled A below), or you use the pagination buttons to click through one by one (labeled B below). Changing the page in the media viewer will not reset anything else on the browser page; it is safe to shift between media pages while transcribing.
 
@@ -101,7 +105,7 @@ The **media viewer** has five buttons which you can use to manipulate the image.
 * D. image rotation
 * E. reset to original zoom and rotation.
 
-If the area for viewing media is very small, you can try the follow options. First, use the arrow icon on the edge of the *Record actions* drawer to collapse the drawer. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window.
+If the area for viewing media is very small, you can try the follow options. First, use the arrow icon on the edge of the *Record actions* drawer on the right side of the browser to collapse the drawer and gain more space. Second, try toggling between side by side and top-bottom layouts for the media and form. Finally, focus mode expands the work area to take the entire browser window.
 
 ### Transcription forms
 
@@ -128,7 +132,7 @@ Every field type for the form offers a series of checkbox options in addition to
 * Is illegible: use to indicate illegible entries in the original form or data.
 * Reset value will revert this value to the default options when you save your changes. When checked, you cannot interact with the data entry options for this field.
 
-A note on null values: Null values for required fields will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid. 
+A note on null values: Null values for required fields will be flagged by DataScribe as invalid unless they are also marked as illegible or missing. Illegible or missing values are always valid.
 
 ### Record actions
 
@@ -140,7 +144,7 @@ You can expand or collapse the record actions drawer by clicking on the right ar
 
 The **“Needs review”** checkbox is intended for transcribers to use in order to flag a record for their reviewers. Remember that approval happens at *the item level* so the "review" flag on a *record* should be used to request help. Use the Transcriber notes text box to leave a note for the reviewer to explain why you have flagged the record.
 
-The **“Needs work”** checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved. Use the
+The **“Needs work”** checkbox is for reviewers only, and allows them to flag a record as needing revision and further work before it is approved. Use the Reviewer notes text box to leave a message explaining what work needs to be done.
 
 If this is at least the second record for this item, you can adjust the record position using the **position dropdown**. By default, a record is added immediately following the previous created record. Record position allows you to insert a missed row if needed. The initial position dropdown offers three options:
 
