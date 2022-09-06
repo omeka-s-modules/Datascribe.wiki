@@ -125,11 +125,11 @@ This is the third option in the "More actions" dropdown.
 
 > [[/images/dsDataset_actionExport.png|More actions dropdown open with a blue arrow pointing to the export dataset option]]
 
-Use this link to generate the dataset as an exportable csv file. Note that the file will only include records from approved items, and any invalid values will be given as “null” in the CSV. 
+Use this link to generate the dataset as an exportable csv file. Note that the file will only include records from approved items, and any invalid values will be given as “null” in the CSV.
 
 Running an export will overwrite any previous export file.
 
-Once the export is complete, you will be able to [download](#download-dataset) the dataset from the link in the right-hand drawer. 
+Once the export is complete, you will be able to [download](#download-dataset) the dataset from the link in the right-hand drawer.
 
 ### Move dataset
 
@@ -137,6 +137,9 @@ This is the fourth option in the "More actions" dropdown.
 
 > [[/images/dsDataset_actionMove.png|More actions dropdown open with a blue arrow pointing to the move dataset option]]
 
+This action allows you to move a dataset from its current project to a new project. The right-hand drawer will open with the header "Move dataset" and a dropdown of all the projects in your DataScribe installation. In the dropdown menu, select the project to which you want to move the dataset. Then click the "move dataset" button underneat the dropdown menu.
+
+> [[/images/dsDataset_actionMoveDrawer.png|Move dataset drawer with the dropdown showing the project "1950 US Census Continental"]]
 
 ### Download dataset
 
@@ -157,7 +160,7 @@ An exported csv will have three columns in addition to the data created in the d
 
 ### Export form
 
-This action is available from the drawer in the Dataset view, near the download dataset option. You can export the form from the dataset to import when [creating new datasets](#adding-datasets). *Note* that you cannot import a form to an existing dataset - only new datasets.
+This action is available from the drawer in the Dataset view, near the download dataset option. You can export the form from the dataset to import when [creating new datasets](#adding-datasets). *Note:*  you cannot import a form to an existing dataset - only new datasets.
 
 When you click on the link, your browser will prompt you to select where to save the form. The form will be called "form_export" by default - you can change this in the download and save dialog. Forms are exported in json format.
 
