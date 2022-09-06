@@ -55,7 +55,7 @@ To remove a user from the project, find them in the list of users. Click the tra
 
 > [[/images/dsProject_deleteUsers.png|Users tab with two users, Jim and Megan, with their emails redacted. A blue arrow points to the trash can icon to delete a user.]]
 
-If you are removing users from the Omeka S installation as well as the project, you **must** remove them from the DataScribe Project **before** you delete them from Omeka S. If you delete a user from Omeka S before you have removed them from the project, it will break your ability to add or remove users from the project.
+**Note!** If you are removing users from the Omeka S installation as well as the project, you **must** remove them from the DataScribe Project **before** you delete them from Omeka S. If you delete a user from Omeka S before you have removed them from the project, it will break your ability to add or remove users from the project.
 
 ## Browse projects
 
