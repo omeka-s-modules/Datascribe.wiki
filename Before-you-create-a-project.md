@@ -28,4 +28,4 @@ The DataScribe transcription interface currently supports:
 - 'image/png'
 - 'image/svg+xml'
 
-If you have tiff or pdf images, you will need to convert them to one of the above formats.
+There is some support for IIIF filetypes (jp2, etc), however in order for DataScribe to recognize these filetypes the media must have been [added to the Omeka S item as a IIIF media](https://omeka.org/s/docs/user-manual/content/items/#media) and not as an upload or uri import.

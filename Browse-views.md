@@ -69,7 +69,7 @@ The filter dropdown is organized into sections
 
 Using the advanced search button, which is located between the pagination indicator and the items table, you can perform an advanced search of items in this dataset.
 
-![Advanced search form with options as described below, no inputs](images/dsItem_AdvSearch.png)
+> [[images/dsItem_AdvSearch.png|Advanced search form with options as described below, no inputs]]
 
 Click on Advanced Search takes you to a new page with a search form. There are two sections to the form: one for searching DataScribe items based on the DataScribe properties and one for searching DataScribe items based on metadata in the related Omeka S item. All search queries will return results in *DataScribe* and not Omeka.
 
@@ -108,6 +108,8 @@ To select specific items, click their checkboxes on (they will display with a ch
 Using the "Edit all" option will edit *all of the items in the dataset*, not just those on the current page.
 
 Once you click go, you will be taken to a new page. In the main area are the batch edit options. On the right of the window is a display with the titles of the items you are editing as well as a count of the total number of items being edited.
+
+> [[/images/dsItem_batchEdit.png|Batch editing record from the Onondaga dataset. The right-hand drawer names all of the items being edited.]]
 
 * **Lock Action** a dropdown with the following options:
   * No change
@@ -204,7 +206,7 @@ On the right side of the window is a drawer with a series of actions:
 
 You can perform an advanced search of records in each item.
 
-![Advanced search form with options as described below, no inputs](images/dsBrowse_recordAdvSearch.png)
+> [[/images/dsBrowse_recordAdvSearch.png|Advanced search form with options as described below, no inputs]]
 
 Click on Advanced Search takes you to a new page with a form where you can search by one, a few, or all of the following options:
 
