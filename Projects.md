@@ -20,6 +20,8 @@ On the **Users** tab you can add existing Omeka S users to the project.
 
 To add a user to the project, click on their name in the drawer on the right side of the window. Once you have added a user, they will appear in a table in the main work area for the tab. You can use the dropdown menu in their row to assign them a [user role](#user-roles), either transcriber or reviewer (see below for more information on user roles). Make sure to add yourself.
 
+> [[/images/dsProject_addProject.png|New project page on the User tab. The right hand sidebar has a closed alphabetical dropdown menu.]]
+
 In the upper right-hand corner of the window is an eye icon which you can use to toggle the visibility of your project. If it is public (eye), then any logged-in user of the Omeka instance will be able to see your project. If it is private (eye with a slash through it), your project will only be visible to the users you have added and to [Global Administrator and Supervisor-level users](https://omeka.org/s/docs/user-manual/admin/users/#roles-and-permissions) of the Omeka installation.
 
 To create the project, click Add in the upper right-hand corner of the window.
@@ -50,6 +52,8 @@ If you are creating Omeka S user accounts for people who will *only* be transcri
 ### Deleting Users
 
 To remove a user from the project, find them in the list of users. Click the trash can icon for their row in the list and click save.
+
+> [[/images/dsProject_deleteUsers.png|Users tab with two users, Jim and Megan, with their emails redacted. A blue arrow points to the trash can icon to delete a user.]]
 
 If you are removing users from the Omeka S installation as well as the project, you **must** remove them from the DataScribe Project **before** you delete them from Omeka S. If you delete a user from Omeka S before you have removed them from the project, it will break your ability to add or remove users from the project.
 

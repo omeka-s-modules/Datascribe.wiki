@@ -18,6 +18,7 @@ This will take you to the form to build a new dataset. There are fields for:
 * Item Set (required): Select from a dropdown of item sets in the Omeka S install.
 * Revert review status: checkbox. Check this to automatically revert an approved item's review status to "not reviewed" when a record belonging to the item is added or modified. The default behavior is to retain the approved review status.
   * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export.
+* Export missing and illegible: checkbox. When this box is checked, the export will append columnns for illegible and missing flags for each field.
 * Import form: import a DataScribe dataset form (json). This option is *only available* when adding a new dataset.
 
 > [[/images/dsDataset_addNew.png|An empty form for a new dataset with fields as described.]]
@@ -58,23 +59,45 @@ The "Browse records" and "Edit dataset" buttons are always visible; other option
 
 > [[/images/dsDataset_actions1.png|the top half of a Dataset view, with the dropdown menu of dataset actions open.]]
 
-The options to export the [dataset](#export-dataset) and the [dataset form](#export-form) can be found at the very bottom of the right-hand drawer.
+The options to export the [dataset](#download-dataset) and the [dataset form](#export-form) can be found at the very bottom of the right-hand drawer.
 
 > [[/images/dsDataset_actions2.png|The bottom of a browse items page with red arrows pointing to the export form and download dataset links.]]
 
 ### Browse toggle
 
-Depending on what your current browse view is, this will either display as “Browse records” or “Browse items”. Use this to toggle between the two views.
+This button is in the upper right-hand corner of the browser window, next to the "Edit Dataset" button.
+
+> [[/images/dsDataset_actionBrowse.png|Dataset action buttons with a red circle around the "Browse" button]]
+
+Depending on what your current browse view is, this will either display as “Browse records” or “Browse items”. Use this button to toggle between the two views.
 
 ### Edit dataset
 
-Editing the dataset presents you with a page two tabs: General and [Form Builder](/Datasets-forms.md).
+This button is in the upper right-hand corner of the browser window, next to the "More actions" button.
 
-The General options are almost the same as when you created the dataset. You can to edit the name, description, and guidelines of a dataset. Note that changing the associated item set will result in a loss of data. You can choose whether or not to revert the review status. Note that you *cannot* import a form into an existing dataset.
+> [[/images/dsDataset_actionEdit.png|Dataset action buttons with a red circle around the "Edit" button]]
 
-The Form Builder tab allows you to edit the form for your dataset
+Editing the dataset opens a page with two tabs: General, which has many of the same options as when you created the dataset; and the [Form Builder](/Datasets-forms.md) tab.
+
+The General options are largely the same as when you created the dataset:
+
+* Name (required): a name for the dataset
+* Description: A description of the dataset. This will display in the dataset metadata when viewing the project.
+* Guidelines: Instructions and useful information for transcribers of this dataset.
+* Item Set: Be aware that *changing the associated item set will result in dataloss*.
+* Revert review status: checkbox. Check this to automatically revert an approved item's review status to "not reviewed" when a record belonging to the item is added or modified. The default behavior is to retain the approved review status.
+  * This matters when exporting data - only approved data is exported. So if the box is unchecked, changes to items which are approved will be automatically added to the export.
+* Export missing and illegible: checkbox. When this box is checked, the export will append columnns for illegible and missing flags for each field.
+
+Note that you *cannot* import a form into an existing dataset.
+
+The [Form Builder](/Datasets-forms.md) tab allows you to create or edit the form for your dataset
 
 ### Sync dataset
+
+This is the first option in the "More actions" dropdown.
+
+> [[/images/dsDataset_actionSync.png|More actions dropdown open with a blue arrow pointing to the sync dataset option]]
 
 Syncing updates the dataset with the information from the items in the item set. You should synchronize periodically, any time items are added or removed from the item set.
 
@@ -84,6 +107,10 @@ Syncing does not send any information from DataScribe to Omeka S.
 
 ### Validate dataset
 
+This is the second option in the "More actions" dropdown.
+
+> [[/images/dsDataset_actionValidate.png|More actions dropdown open with a blue arrow pointing to the validate dataset option]]
+
 Running a validation checks the inputs in all existing records against any settings you have in the form builder. For example, it will check  whether required fields are filled, whether numbers match the required format, and whether data in a field matches any regular expressions you have implemented.
 
 Once you have run the validation, records with invalid values will be marked with a red alert, or exclamation point, on their browse rows. You will be able to filter by items and records “with values marked as invalid” in order to find them more quickly.
@@ -92,9 +119,28 @@ Once you have run the validation, records with invalid values will be marked wit
 
 You should validate periodically, after fields are added to the form, after field validation rules change, and before exporting the dataset.
 
+### Export dataset
+
+This is the third option in the "More actions" dropdown.
+
+> [[/images/dsDataset_actionExport.png|More actions dropdown open with a blue arrow pointing to the export dataset option]]
+
+Use this link to generate the dataset as an exportable csv file. Note that the file will only include records from approved items, and any invalid values will be given as “null” in the CSV. 
+
+Running an export will overwrite any previous export file.
+
+Once the export is complete, you will be able to [download](#download-dataset) the dataset from the link in the right-hand drawer. 
+
+### Move dataset
+
+This is the fourth option in the "More actions" dropdown.
+
+> [[/images/dsDataset_actionMove.png|More actions dropdown open with a blue arrow pointing to the move dataset option]]
+
+
 ### Download dataset
 
-Use this link to download the exported dataset as a csv file. Note that the file will only include records from approved items. Any invalid values will be given as “null” in the CSV. Running an export will overwrite any previous export file.
+Once you have validated and exported the dataset
 
 Exported files are stored in the Omeka install. They are made available in the Dataset metadata drawer on the right hand side of the window. Once you have completed a successful export, the bottom option of the drawer with have the heading "Download dataset."
 
