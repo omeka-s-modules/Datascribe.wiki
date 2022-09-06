@@ -23,4 +23,3 @@ DataScribe **Project:** a dataset or group of datasets. Some DataScribe uses mig
 DataScribe **Items** are the part of DataScribe which corresponds to items in Omeka S - it is a one to one correlation. Every DataScribe item also exists as an item in the Omeka S installation. The Omeka S item is where you can find metadata (information) about the source, rights, etc for each item. The media files which you view when transcribing are attached to the items.  Note that an item can be in more than one dataset. When transcribing, an item has at least one Record.
 
 **Records** are individual pieces of data for an item. A single data scribe record will appear as a row when the transcribed data is exported. In terms of a general workflow transcription happens at the record level and review happens at the item level. However transcribers may leave notes end flag individual records for attention even when the full item is not ready to be reviewed.
-
