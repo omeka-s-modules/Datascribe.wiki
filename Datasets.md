@@ -21,7 +21,7 @@ This will take you to the form to build a new dataset. There are fields for:
 * Export missing and illegible: checkbox. When this box is checked, the export will append columnns for illegible and missing flags for each field.
 * Import form: import a DataScribe dataset form (json). This option is *only available* when adding a new dataset.
 
-> [[/images/dsDataset_addNew.png|An empty form for a new dataset with fields as described.]]
+> [[/images/dsDataset_addNewDataset.png|An empty form for a new dataset with fields as described.]]
 
 Using the eye icon in the upper right corner, you can set the dataset as private or public. Private datasets are only visible to Global Admins of the Omeka S install and those users who have been added to the project. A public dataset can be viewed by anyone who is logged in to the Omeka S installation.
 
