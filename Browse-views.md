@@ -83,7 +83,7 @@ Click on Advanced Search takes you to a new page with a search form. There are t
   * Approved
 * Submitted Status: dropdown menu, select submitted or not submitted
 * Reviewed Status: dropdown menu, select reviewed or not reviewed.
-* Locked status: dropdown menu, select locked or unlocked.
+* Locked status: dropdown menu. The first options are locked or unlocked. Below that may appear "Locked by" followed by a list of usernames - select a user to find all items which have been locked to that user, either by themselves or a project manager.
 * Transcriber notes status: dropdown menu, select has notes or has no notes.
 * Reviewer notes stats: dropdown menu, select has notes or has no notes.
 * Search transcriber notes: enter words in this text field to run a keyword search on the transcriber notes fields for items in this dataset.
