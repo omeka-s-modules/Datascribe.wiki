@@ -1,4 +1,4 @@
-DataScribe Documentation
+# DataScribe Documentation
 
 * [Home](https://github.com/chnm/Datascribe-module/wiki/home)
 * [Before you create a project](https://github.com/chnm/Datascribe-module/wiki/Before-you-create-a-project)
@@ -12,7 +12,7 @@ DataScribe Documentation
   * [Reviewing transcriptions](https://github.com/chnm/Datascribe-module/wiki/Reviewing-transcriptions)
 * [Glossary](https://github.com/chnm/Datascribe-module/wiki/Glossary-of-terms)
 
-Documentation en Español 
+# Documentation en Español 
 
 * [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es.md)
 * [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/antes_crear_proyecto.md)
