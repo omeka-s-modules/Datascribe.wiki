@@ -11,3 +11,8 @@ DataScribe Documentation
   * [How to transcribe](https://github.com/chnm/Datascribe-module/wiki/Transcribing-data)
   * [Reviewing transcriptions](https://github.com/chnm/Datascribe-module/wiki/Reviewing-transcriptions)
 * [Glossary](https://github.com/chnm/Datascribe-module/wiki/Glossary-of-terms)
+
+Documentation en Español 
+
+* [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es.md)
+* [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/antes_crear_proyecto.md)
