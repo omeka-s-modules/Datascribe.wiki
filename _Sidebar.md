@@ -14,5 +14,5 @@
 
 # Documentation en Español 
 
-* [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es.md)
-* [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/antes_crear_proyecto.md)
+* [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es)
+* [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/antes_crear_proyecto)
