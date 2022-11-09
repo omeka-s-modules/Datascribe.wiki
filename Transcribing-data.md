@@ -150,7 +150,7 @@ If this is at least the second record for this item, you can adjust the record p
 
 * Default position
 * Insert before
-* Insert after.
+* Insert after
 
 If you choose “insert before” or “insert after”, a second dropdown will appear with all the records in this item, giving their record number and primary field.
 

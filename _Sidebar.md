@@ -24,3 +24,4 @@
 * Transcripción
   * [Transcripción de Datos](https://github.com/chnm/Datascribe-module/wiki/Transcripcion-de-datos)
   *
+* [Glossario](https://github.com/chnm/Datascribe-module/wiki/Glossario)
