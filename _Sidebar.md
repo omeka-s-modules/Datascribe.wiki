@@ -12,7 +12,8 @@
   * [Reviewing transcriptions](https://github.com/chnm/Datascribe-module/wiki/Reviewing-transcriptions)
 * [Glossary](https://github.com/chnm/Datascribe-module/wiki/Glossary-of-terms)
 
-# Documentation en Español 
+# Documentation en Español
 
 * [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es)
-* [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/antes_crear_proyecto)
+* [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/Antes-crear-proyecto)
+* [Panel de control](https://github.com/chnm/Datascribe-module/wiki/Panel-de-Control)
