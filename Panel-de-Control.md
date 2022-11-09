@@ -43,6 +43,6 @@ Para cada conjunto de datos, verá las siguientes opciones y enlaces:
 
 El panel Todos los Proyectos, (All projects) muestra un listado con todos los proyectos en DataScribe. La tabla tiene dos columnas, una para el título del proyecto y otra para el creador del proyecto.
 
-Al hacer clic en el título del proyecto, usted tendrá acceso a los conjuntos de datos para buscar esa página. 
+Al hacer clic en el título del proyecto, usted tendrá acceso a los conjuntos de datos para buscar esa página.
 
 Al hacer clic en el nombre del creador, usted podrá acceder a la página de administración de Omeka S para ese usuario y saldrá de las funciones del módulo DataScribe.

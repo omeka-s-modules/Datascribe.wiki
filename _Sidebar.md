@@ -17,3 +17,6 @@
 * [Main](https://github.com/chnm/Datascribe-module/wiki/Home_es)
 * [Antes de crear un proyecto](https://github.com/chnm/Datascribe-module/wiki/Antes-crear-proyecto)
 * [Panel de control](https://github.com/chnm/Datascribe-module/wiki/Panel-de-Control)
+* [Administración de Proyectos](https://github.com/chnm/Datascribe-module/wiki/)
+* [Administración de Conjuntos de Datos](https://github.com/chnm/Datascribe-module/wiki/)
+  * [Fichas de Conjunto de Datos](https://github.com/chnm/Datascribe-module/wiki/)
