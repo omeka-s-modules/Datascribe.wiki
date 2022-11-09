@@ -23,5 +23,5 @@
 * [Examinar vistas](https://github.com/chnm/Datascribe-module/wiki/Examinar-vistas)
 * Transcripción
   * [Transcripción de Datos](https://github.com/chnm/Datascribe-module/wiki/Transcripcion-de-datos)
-  *
+  * [Revisión de las Transcripciones](https://github.com/chnm/Datascribe-module/wiki/Revision-Transcripciones.md)
 * [Glossario](https://github.com/chnm/Datascribe-module/wiki/Glossario)
