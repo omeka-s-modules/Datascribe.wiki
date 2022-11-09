@@ -20,3 +20,4 @@
 * [Administración de Proyectos](https://github.com/chnm/Datascribe-module/wiki/Proyectos)
 * [Administración de Conjuntos de Datos](https://github.com/chnm/Datascribe-module/wiki/Conjuntos-de-datos)
   * [Fichas de Conjunto de Datos](https://github.com/chnm/Datascribe-module/wiki/Fichas-de-Conjunto-de-datos)
+* [Examinar vistas](https://github.com/chnm/Datascribe-module/wiki/Examinar-vistas)
