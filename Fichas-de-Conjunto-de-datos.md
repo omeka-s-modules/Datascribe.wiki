@@ -64,8 +64,8 @@ En el siguiente ejemplo, el nombre del campo es simplemente "Fecha". El asterisc
 
 > [[/images/dsForm_dateExample.png|Date field block in a transcription form, as described.]]
 
-### Fecha-Hora (DateTime
-)
+### Fecha-Hora (DateTime)
+
 Esta opción crea un campo que especifica valores de fecha y hora como opciones de entrada. Como en la opción Fecha, todas las fechas serán exportadas en formato ISO 8601, usando el Calendario Gregoriano. Los transcriptores podrán seleccionar de un menú desplegable para el año, mes, día, y hora, minuto y segundo.
 
 Las opciones disponibles son:
