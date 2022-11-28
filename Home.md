@@ -8,6 +8,8 @@ Install and activate the module [following the instructions for Omeka S modules]
 
 > [[images/dsMain_find.png|Omeka S navigation with a red arrow pointing to the label 'DataScribe' under the Modules heading.]]
 
+Note: in order to be able to export datasets, the directory `/files/asset` in your Omeka S installation must be writable by the system.
+
 ## About DataScribe
 
 DataScribe is a module which uses Omeka S items and item sets to facilitate the transcription of historic structured data (that is, information written in columns and rows or recorded in other sorts of tables).
