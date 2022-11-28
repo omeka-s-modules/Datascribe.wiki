@@ -165,3 +165,5 @@ This action is available from the drawer in the Dataset view, near the download 
 When you click on the link, your browser will prompt you to select where to save the form. The form will be called "form_export" by default - you can change this in the download and save dialog. Forms are exported in json format.
 
 > [[/images/dsDataset_exportForm.png|Right hand sidebar of a dataset with blue circle around the "Export form" option]]
+
+If you run an export and the file does not update or there is no file to download, check the [Omeka S job](https://omeka.org/s/docs/user-manual/admin/jobs/) for an error message.
