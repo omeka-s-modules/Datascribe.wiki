@@ -1,6 +1,7 @@
 # DataScribe Documentation
 
 * [Home](https://github.com/chnm/Datascribe-module/wiki/home)
+* [Installing and Updating](https://github.com/chnm/Datascribe-module/wiki/Installing-and-Updating)
 * [Before you create a project](https://github.com/chnm/Datascribe-module/wiki/Before-you-create-a-project)
 * [Dashboard](https://github.com/chnm/Datascribe-module/wiki/Dashboard)
 * [Managing Projects](https://github.com/chnm/Datascribe-module/wiki/Projects)
