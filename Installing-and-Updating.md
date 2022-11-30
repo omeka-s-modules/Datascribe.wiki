@@ -2,10 +2,12 @@ You should follow the general processes outlined in the Omeka S user manual to [
 
 ## Installing
 
-In order to be able to export datasets, the directory /files/asset in your Omeka S installation must be writable by the system.
+After you have installed DataScribe, check the permissions on the directory `/files/assets` in your Omeka S installation. This must be writable by the installation in order for exports to work.
 
 ## Updating
 
-Version number tweaking in the SQL if version is beta and not 1.0
+When updating, be sure that the permissions for `/files/assets` still allow the system to write dataset exports. 
 
-Clear cache for full screen weirdness. 
+During the upgrade process, DataScribe checks previous version numbers to determine what scripts to run. If you have been using a beta of an update, you will need to change the version number in the MyQSL database so that the update runs properly. Module version numbers are stored in the `modules` table of your Omeka S database; change the version to make the previous *released* version of the module.
+
+If your users have problems with the media viewer or focus mode after running an update, have them clear the cache on their browser.
