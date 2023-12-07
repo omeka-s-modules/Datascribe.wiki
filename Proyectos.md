@@ -32,7 +32,7 @@ Es posible agregar usuarios y cambiar el nombre o la descripción de un proyecto
 
 ## Roles de los Usuarios
 
-Al agregar un usuario al proyecto, usted le dará acceso a todos los conjuntos de datos del proyecto. Usted deberá agregarse como usuario para poder crear conjuntos de datos e interactuar con ellos (consulte la nota a continuación).
+Al agregar un usuario al proyecto, usted le dará acceso a todos los conjuntos de datos del proyecto. Usted deberá agregarse como usuario para poder interactuar con conjuntos de datos (consulte la nota a continuación).
 
 ### Existen dos roles de usuario en DataScribe
 
