@@ -34,7 +34,7 @@ You can add users and change the name or description of a project at any time us
 
 ## Users
 
-Adding a user to the project gives them access to all of the datasets in the project. You will need to **add yourself** as a user in order to create and interact with datasets.
+Adding a user to the project gives them access to all of the datasets in the project. You will need to **add yourself** as a user in order to fully interact with datasets.
 
 ### User roles
 
