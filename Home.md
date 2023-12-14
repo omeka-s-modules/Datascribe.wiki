@@ -2,7 +2,7 @@
 Title: DataScribe User Manual
 ---
 
-**DataScribe requires Omeka S version 3.0 or higher.**
+**DataScribe requires Omeka S version 3.x.**
 
 Install and activate the module [following the instructions for Omeka S modules](https://omeka.org/s/docs/user-manual/modules/#installing-modules). Once the module is installed and active, it will appear in the left-hand navigation of your Omeka S installation, under the modules heading:
 
