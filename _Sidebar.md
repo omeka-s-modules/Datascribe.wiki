@@ -26,3 +26,54 @@
   * [Transcripción de Datos](https://github.com/chnm/Datascribe-module/wiki/Transcripcion-de-datos)
   * [Revisión de las Transcripciones](https://github.com/chnm/Datascribe-module/wiki/Revision-Transcripciones.md)
 * [Glossario](https://github.com/chnm/Datascribe-module/wiki/Glossario)
+
+# Website materials
+
+* [Home](Site-docs/index.md)
+
+## Resources
+
+* [Resources](Site-docs/resources.md)
+
+### Case studies
+
+* [Case studies](Site-docs/resources/casestudies.md)
+* [PDF 1](Site-docs/resources/casestudies/CaseStudy_AmericanReligiousEcologies.pdf)
+* [PDF 2](Site-docs/resources/casestudies/DataScribe_BillsOfMortality_CaseStudy.pdf)
+* [PDF 3](Site-docs/resources/casestudies/DataScribeCaseStudy_1950CensusUS.pdf)
+* [PDF 4](Site-docs/resources/casestudies/PesteBubonica_Iquique1903.pdf)
+* [PDF 5](Site-docs/resources/casestudies/Plague_Iquique1903.pdf)
+
+### Tutorials
+
+* [Tutorials](Site-docs/resources/tutorials.md)
+* [Tutorials](Site-docs/resources/tutorials/buildform.md)
+* [Tutorials](Site-docs/resources/tutorials/buildproject.md)
+* [Tutorials](Site-docs/resources/tutorials/exportdataset.md)
+* [Tutorials](Site-docs/resources/tutorials/formexportimport.md)
+* [Tutorials](Site-docs/resources/tutorials/nondigitizedsources.md)
+* [Tutorials](Site-docs/resources/tutorials/reimportdata.md)
+* [Tutorials](Site-docs/resources/tutorials/reviewitems.md)
+* [Tutorials](Site-docs/resources/tutorials/syncdataset.md)
+* [Tutorials](Site-docs/resources/tutorials/transcribinganitem.md)
+
+### Lesson plans
+
+* [Lesson plans](Site-docs/resources/lessonplans.md)
+* [PDF](Site-docs/resources/lessonplans/DataScribeProjectBuilding.pdf)
+* [DOCX](Site-docs/resources/lessonplans/DataScribeFormLessonplan.docx)
+
+## Support
+
+* [Support](Site-docs/support.md)
+* [Project planning](Site-docs/support/projectplanning.md)
+* [Quick start](Site-docs/support/quickstartguide.md)
+* [Quick start PDF](Site-docs/support/DataScribeQuickStart.pdf)
+* Wayback link to https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/ 
+* and https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/
+* User manual - external link
+* Omeka forum - external link
+
+## About
+
+* [About](Site-docs/about.md)
