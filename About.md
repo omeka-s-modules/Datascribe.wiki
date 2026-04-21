@@ -1,4 +1,6 @@
-# About
+---
+Title: About
+---
 
 ---
 
