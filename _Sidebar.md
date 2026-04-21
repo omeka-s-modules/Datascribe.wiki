@@ -29,7 +29,7 @@
 
 # Website materials
 
-* [Home](Site-docs/index.md)
+* [Home](https://github.com/chnm/Datascribe-module/wiki/Site-docs/index.md)
 
 ## Resources
 
