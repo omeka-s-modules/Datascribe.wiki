@@ -12,7 +12,7 @@ For this process, you will need:
 
 **Note** This mapping process described here will only work when importing the exported data into the _same_ Omeka S installation where the DataScribe transcription has taken place.
 
-The screenshots in this example are primarily from 1950 Census data using the Census Sheet Data form [(download json file)](../../../tutorials/censusSheetDataForm.json), importing into items using the Census Items resource template [(download json file)](../../../tutorials/censusDocumentTemplate.json). If you want to run a test using these resources, download the linked json files and a selection of pages from the [1950 Census website](https://1950census.archives.gov). Create a dataset with the form and transcribe at least three sheets (items).
+The screenshots in this example are primarily from 1950 Census data using the Census Sheet Data form [(download json file)](censusSheetDataForm.json), importing into items using the Census Items resource template [(download json file)](censusDocumentTemplate.json). If you want to run a test using these resources, download the linked json files and a selection of pages from the [1950 Census website](https://1950census.archives.gov). Create a dataset with the form and transcribe at least three sheets (items).
 
 ## Add exported data to existing items
 
@@ -36,7 +36,7 @@ If the validation goes smoothly, re-open the “More actions” dropdown and sel
 
 Open the csv file to ensure that it is complete and that all of the rows have the proper formatting.
 
-![Spreadsheet with data from a DataScribe export. There are four rows. The last column of each has multiple values separated by a semicolon.](../../../tutorials/reimportDST-csvReview.png)
+![Spreadsheet with data from a DataScribe export. There are four rows. The last column of each has multiple values separated by a semicolon.](reimportDST-csvReview.png)
 
 The above image shows the export from DataScribe, modified with alternating colors for the rows for readability. Note the column with the Omeka S item identifier. The final column, `Street names`, has multiple values which are separated by a semicolon.
 
@@ -64,7 +64,7 @@ Be sure that the correct symbol is entered for the multi-value separator, if you
 
 In the advanced settings tab, use the Import type dropdown to choose: “Append data to the resource: Add new data to the resource, based on an identifier for an existing resource. (Cannot be undone.)”
 
-![Advanced settings tab with the option to append data selected. The dropdown for identifier is set to Omeka Item # and the property is set to internal ID](../../../tutorials/reimportDST-importAdvSett.png)
+![Advanced settings tab with the option to append data selected. The dropdown for identifier is set to Omeka Item # and the property is set to internal ID](reimportDST-importAdvSett.png)
 
 For the identifier column, chose the Omeka Item # column. This column is automatically created by DataScribe in the export. For the identifier property, choose “internal ID” (meaning the Omeka S item ID).
 
@@ -96,15 +96,15 @@ Follow the directions as given above, this time using a csv where there are mult
 
 In this instance, we have imported the names and locations from the _Directory_ into the properties “has part” and “spatial coverage”, respectively.
 
-![Screenshot of a csv file with three rows of data. There are columns for Omeka S Item, DataScribe Item ID, Name, Occupation, and Location](../../../tutorials/reimportDST-Var1a.png)
+![Screenshot of a csv file with three rows of data. There are columns for Omeka S Item, DataScribe Item ID, Name, Occupation, and Location](reimportDST-Var1a.png)
 
 This image shows the mapping tab in the csv import module:
 
-![In the mapping tab, there are only two properties mapped. Name is linked to Has Part. Location is mapped to Spatial Coverage](../../../tutorials/reimportDST-Var1b.png)
+![In the mapping tab, there are only two properties mapped. Name is linked to Has Part. Location is mapped to Spatial Coverage](reimportDST-Var1b.png)
 
 This shows how those rows have become inputs in the metadata of the original item. Note that there is no clear way to connect the peoples’ names with the street names.
 
-![An Omeka S item with three values for the properties 'Has Part' and 'Spatial Coverage'. The values are the same data from the rows in the image of the csv](../../../tutorials/reimportDST-Var1c.png)
+![An Omeka S item with three values for the properties 'Has Part' and 'Spatial Coverage'. The values are the same data from the rows in the image of the csv](reimportDST-Var1c.png)
 
 ### Add records as new items
 
@@ -119,12 +119,12 @@ If you wanted to create new items from your DataScribe export, you could modify 
 
 In this example, the data has been imported as new items. The `Omeka S Item #` column has been mapped to `Is Part Of` and in the column options, the datatype has been set to “Omeka resource (by ID)”.
 
-![Mapping tab of csv import module with settings as described.](../../../tutorials/reimportDST-Var2a.png)
+![Mapping tab of csv import module with settings as described.](reimportDST-Var2a.png)
 
 This import created three new items. As you can see from this item, created in the import, the `Is Part of Property` has for its value the Omeka item for the page on which this data appears in the original document.
 
-![item with plain text metadata for title, description, and spatial coverage. The metadata for Is Part Of is a link to a different Omeka item.](../../../tutorials/reimportDST-Var2b.png)
+![item with plain text metadata for title, description, and spatial coverage. The metadata for Is Part Of is a link to a different Omeka item.](reimportDST-Var2b.png)
 
 ## Download
 
-[Download this tutorial as a pdf.](../../../tutorials/exportImportData.pdf)
+[Download this tutorial as a pdf.](exportImportData.pdf)

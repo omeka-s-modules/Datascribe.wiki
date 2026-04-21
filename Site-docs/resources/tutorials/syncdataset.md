@@ -14,11 +14,11 @@ To sync your dataset you have two options.
 
 First, you can click the phrase ”sync this dataset” located at the center of the Dataset dashboard, and then click again in the right hand drawer to confirm the syncing.
 
-![New dataset created page with no items. A large arrow points to the link 'sync this dataset'.](../../../tutorials/syncDataset1.png)
+![New dataset created page with no items. A large arrow points to the link 'sync this dataset'.](syncDataset1.png)
 
 Second, you can use the Actions dropdown menu located in the upper right corner of the window and select the “sync dataset” option. This action is always available, even after you have begun transcribing the items in the dataset.
 
-![New dataset created page with no items and the more actions dropdown open. A large arrow points to the 'sync dataset' option in the dropdown menu.](../../../tutorials/syncDataset2.png)
+![New dataset created page with no items and the more actions dropdown open. A large arrow points to the 'sync dataset' option in the dropdown menu.](syncDataset2.png)
 
 Refresh the dataset’s page to check the items.
 

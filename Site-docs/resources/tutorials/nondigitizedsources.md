@@ -32,7 +32,7 @@ Select the Item set with the non-digitized source from a dropdown of item sets i
 
 Sync the dataset
 
-Edit the dataset and begin to [create a form](../../../resources/tutorials/buildform) in the same way that you would do it if all your sources were digitized and were stored in Omeka S. Add fields for all of the data that you want to capture.
+Edit the dataset and begin to [create a form](buildform.md) in the same way that you would do it if all your sources were digitized and were stored in Omeka S. Add fields for all of the data that you want to capture.
 
 Keep in mind that inside DataScribe all the records will exist as records of this only sample item. For non-digitized sources, DataScribe will never use the 1 to 1 relation between items and records, for the obvious reason that there are no digitized items in the DataScribe dataset.
 

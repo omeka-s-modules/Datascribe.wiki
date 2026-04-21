@@ -12,7 +12,7 @@ When you click this option, a drawer opens up explaining what the validation doe
 
 Once the data is validated, you can export your dataset. From the “More actions” dropdown, select “Export dataset.” Click the export dataset button and wait for the job to finish. You can see the timestamp of the last export in the Dataset metadata drawer.
 
-![Dataset metadata drawer with blue arrows pointing to the last validated, last exported, and download dataset options](../../../tutorials/exportData1.png)
+![Dataset metadata drawer with blue arrows pointing to the last validated, last exported, and download dataset options](exportData1.png)
 
 To access the export, use the “download dataset” link at the bottom of the dataset metadata sidebar.
 
@@ -20,9 +20,9 @@ If you click the link, it will open the csv data in your browser window. To save
 
 Note that every DataScribe export has columns for the Omeka item number, the DataScribe item number, the DataScribe record number, and the DataScribe record position.
 
-![Snippet of an exported csv viewed in Excel showing the columns for the Omeka and DataScribe meta-information](../../../tutorials/exportDataExcsv.png)
+![Snippet of an exported csv viewed in Excel showing the columns for the Omeka and DataScribe meta-information](exportDataExcsv.png)
 
-[Download this tutorial as a pdf.](../../../tutorials/exportDataset.pdf)
+[Download this tutorial as a pdf.](exportDataset.pdf)
 
 ## Screencast
 
