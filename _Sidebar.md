@@ -24,56 +24,54 @@
 * [Examinar vistas](https://github.com/chnm/Datascribe-module/wiki/Examinar-vistas)
 * Transcripción
   * [Transcripción de Datos](https://github.com/chnm/Datascribe-module/wiki/Transcripcion-de-datos)
-  * [Revisión de las Transcripciones](https://github.com/chnm/Datascribe-module/wiki/Revision-Transcripciones.md)
+  * [Revisión de las Transcripciones](https://github.com/chnm/Datascribe-module/wiki/Revision-Transcripciones)
 * [Glossario](https://github.com/chnm/Datascribe-module/wiki/Glossario)
 
 # Website materials
 
-* [Home](https://github.com/chnm/Datascribe-module/wiki/Site-docs/index.md)
+* [Home](https://github.com/chnm/Datascribe-module/wiki/website-index)
 
 ## Resources
 
-* [Resources](Site-docs/resources.md)
+* [Resources](https://github.com/chnm/Datascribe-module/wiki/resources)
 
 ### Case studies
 
-* [Case studies](Site-docs/resources/casestudies.md)
-* [PDF 1](Site-docs/resources/casestudies/CaseStudy_AmericanReligiousEcologies.pdf)
-* [PDF 2](Site-docs/resources/casestudies/DataScribe_BillsOfMortality_CaseStudy.pdf)
-* [PDF 3](Site-docs/resources/casestudies/DataScribeCaseStudy_1950CensusUS.pdf)
-* [PDF 4](Site-docs/resources/casestudies/PesteBubonica_Iquique1903.pdf)
-* [PDF 5](Site-docs/resources/casestudies/Plague_Iquique1903.pdf)
+* [Case studies](https://github.com/chnm/Datascribe-module/wiki/casestudies)
+* [PDF 1](casestudies/CaseStudy_AmericanReligiousEcologies.pdf)
+* [PDF 2](casestudies/DataScribe_BillsOfMortality_CaseStudy.pdf)
+* [PDF 3](casestudies/DataScribeCaseStudy_1950CensusUS.pdf)
+* [PDF 4](casestudies/PesteBubonica_Iquique1903.pdf)
+* [PDF 5](casestudies/Plague_Iquique1903.pdf)
 
 ### Tutorials
 
-* [Tutorials](Site-docs/resources/tutorials.md)
-* [Tutorials](Site-docs/resources/tutorials/buildform.md)
-* [Tutorials](Site-docs/resources/tutorials/buildproject.md)
-* [Tutorials](Site-docs/resources/tutorials/exportdataset.md)
-* [Tutorials](Site-docs/resources/tutorials/formexportimport.md)
-* [Tutorials](Site-docs/resources/tutorials/nondigitizedsources.md)
-* [Tutorials](Site-docs/resources/tutorials/reimportdata.md)
-* [Tutorials](Site-docs/resources/tutorials/reviewitems.md)
-* [Tutorials](Site-docs/resources/tutorials/syncdataset.md)
-* [Tutorials](Site-docs/resources/tutorials/transcribinganitem.md)
+* [Tutorials](https://github.com/chnm/Datascribe-module/wiki/tutorials)
+* [Tutorials](tutorials/buildform)
+* [Tutorials](tutorials/buildproject)
+* [Tutorials](tutorials/exportdataset)
+* [Tutorials](tutorials/formexportimport)
+* [Tutorials](tutorials/nondigitizedsources)
+* [Tutorials](tutorials/reimportdata)
+* [Tutorials](tutorials/reviewitems)
+* [Tutorials](tutorials/syncdataset)
+* [Tutorials](tutorials/transcribinganitem)
 
 ### Lesson plans
 
-* [Lesson plans](Site-docs/resources/lessonplans.md)
-* [PDF](Site-docs/resources/lessonplans/DataScribeProjectBuilding.pdf)
-* [DOCX](Site-docs/resources/lessonplans/DataScribeFormLessonplan.docx)
+* [Lesson plans](https://github.com/chnm/Datascribe-module/wiki/lessonplans)
+* [PDF](lessonplans/DataScribeProjectBuilding.pdf)
+* [DOCX](lessonplans/DataScribeFormLessonplan.docx)
 
 ## Support
 
-* [Support](Site-docs/support.md)
-* [Project planning](Site-docs/support/projectplanning.md)
-* [Quick start](Site-docs/support/quickstartguide.md)
-* [Quick start PDF](Site-docs/support/DataScribeQuickStart.pdf)
-* Wayback link to https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/ 
-* and https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/
-* User manual - external link
-* Omeka forum - external link
+* [Support](https://github.com/chnm/Datascribe-module/wiki/support)
+* [Project planning](https://github.com/chnm/Datascribe-module/wiki/projectplanning)
+* [Quick start](https://github.com/chnm/Datascribe-module/wiki/quickstartguide)
+* [Quick start PDF](DataScribeQuickStart.pdf)
+* Wayback link to [https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/](https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/) 
+* and [https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/](https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/)
 
 ## About
 
-* [About](Site-docs/about.md)
+* [About](https://github.com/chnm/Datascribe-module/wiki/website-about)
