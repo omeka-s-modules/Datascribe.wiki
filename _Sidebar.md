@@ -60,7 +60,7 @@
 ### Lesson plans
 
 * [Lesson plans](https://github.com/chnm/Datascribe-module/wiki/lessonplans)
-  * [PDF](lessonplans/DataScribeProjectBuilding.pdf)
+  * [PDF](lessonplans/DataScribe_Lessonplan_Forms.pdf)
   * [DOCX](lessonplans/DataScribeFormLessonplan.docx)
 
 ## Support
