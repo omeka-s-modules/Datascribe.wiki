@@ -57,7 +57,6 @@
   * [Export a dataset](exportdataset)
   * [Importing DataScribe data to Omeka S](reimportdata)
 
-
 ### Lesson plans
 
 * [Lesson plans](https://github.com/chnm/Datascribe-module/wiki/lessonplans)
@@ -69,9 +68,9 @@
 * [Support](https://github.com/chnm/Datascribe-module/wiki/support)
   * [Project planning](https://github.com/chnm/Datascribe-module/wiki/projectplanning)
 * [Quick start](https://github.com/chnm/Datascribe-module/wiki/quickstartguide)
-  * [Quick start PDF](DataScribeQuickStart.pdf)
-  * Wayback link to [https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/](https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/) 
-  * and [https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/](https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/)
+  * [Quick start PDF](https://github.com/chnm/Datascribe-module/wiki/DataScribeQuickStart.pdf)
+* Wayback link to [https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/](https://web.archive.org/web/20240422153807/https://deathbynumbers.org/2022/04/25/from-archival-sources-to-computational-analysis-part-one/)
+* and [https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/](https://web.archive.org/web/20240303115554/https://deathbynumbers.org/2022/05/09/from-archival-sources-to-computational-analysis-part-two/)
 
 ## About
 
