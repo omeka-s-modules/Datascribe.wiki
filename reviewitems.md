@@ -14,7 +14,7 @@ As a reviewer, you will see all the filter options available to transcribers as 
 
 Select the “Items that need review” option, click the Filter button to see only the items that need review.
 
-![Table of items in a dataset with the filter options open. An arrow points to the option for 'all items that need review'.](reviewitems-filter.png)
+![Table of items in a dataset with the filter options open. An arrow points to the option for 'all items that need review'.](tutorials/reviewitems-filter.png)
 
 You can sort these items based on title, the date the item was submitted for review, the item’s review history, and if the item is prioritized or not.
 

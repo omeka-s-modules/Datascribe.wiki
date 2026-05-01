@@ -12,4 +12,4 @@ The following pages offer support for the basic technical approaches and needs w
 
 [Project planning:](projectplanning) Questions to ask and things to consider before you start building your DataScribe projects.
 
-[Quick-start Guide:](quickstart) How to set up everything you need to start working with DataScribe
+[Quick-start Guide:](quickstartguide) How to set up everything you need to start working with DataScribe

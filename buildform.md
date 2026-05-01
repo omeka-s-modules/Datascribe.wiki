@@ -15,7 +15,7 @@ Before you start creating your form in DataScribe, look through the source and a
 
 Go through the original source. Write down all of the possible data points on the page. Then decide which ones are relevant to your questions and therefore need to be included on your form(s).
 
-In [this page](goresliverpooldirectory1860_p40.png) from the _Directory_, there are at least 11 potential data points: page number, last name, first name, listing type (person, business, etc), description, street number, street name, other address information, second address street number, second address street name, other information for second address. How you organize these is up to you and can be guided by your research questions.
+In [this page](tutorials/goresliverpooldirectory1860_p40.png) from the _Directory_, there are at least 11 potential data points: page number, last name, first name, listing type (person, business, etc), description, street number, street name, other address information, second address street number, second address street name, other information for second address. How you organize these is up to you and can be guided by your research questions.
 
 ## Step two: match data points and form fields
 
@@ -87,7 +87,7 @@ One field must be designated as the primary field which acts as the identifier f
 
 Use the worksheet or your own document to decide what fields you want to use for when building your form or forms. Bear in mind that you may end up needing to create multiple forms to best capture data from a source.
 
-Download [full worksheet (PDF)](DataScribe_FormWorksheetFull.pdf) or the [only blank form table](DataScribe_FormWorksheetOnly.pdf).
+Download [full worksheet (PDF)](tutorials/DataScribe_FormWorksheetFull.pdf) or the [only blank form table](tutorials/DataScribe_FormWorksheetOnly.pdf).
 
 One form for the example page could be as follows:
 
@@ -143,4 +143,4 @@ You can build a form for your dataset when adding or editing the dataset. On the
 
 This image shows the form outlined above in the process of being created. The user has saved the form at least once, which is why the `Name` and `Listing type` fields have the right right label instead of just `New field`. The block for descriptor is open to show the guidance which has been added to the field description, as suggested in the notes above.
 
-![Image as described. The guidance reads 'Write as given in the directory, so “insurance agents” ](buildform-Builder.png)
+![Image as described. The guidance reads 'Write as given in the directory, so “insurance agents” ](tutorials/buildform-Builder.png)
