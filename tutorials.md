@@ -14,7 +14,7 @@ Each tutorial is available as a page and can also be downloaded as pdf. Some tut
 
 [Transcribing an item:](transcribinganitem) How to transcribe an item in Datascribe..
 
-[Transcribing Non-Digitized Sources:](nondigitzedsources) Learn how to use DataScribe to work with structured historical data which has not been digitized.
+[Transcribing Non-Digitized Sources:](nondigitizedsources) Learn how to use DataScribe to work with structured historical data which has not been digitized.
 
 [Reviewing transcriptions:](reviewitems) How to review transcribed items in Datascribe.
 
