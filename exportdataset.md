@@ -21,3 +21,5 @@ Note that every DataScribe export has columns for the Omeka item number, the Dat
 ![Snippet of an exported csv viewed in Excel showing the columns for the Omeka and DataScribe meta-information](tutorials/exportDataExcsv.png)
 
 [Download this tutorial as a pdf.](tutorials/exportDataset.pdf)
+
+<div style="padding:73.62% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1192400871?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="DataScribe - Export Data"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
